@@ -508,6 +508,62 @@
     },
     {
       "categories": [
+        "converter",
+        "generator",
+        "mirror-sync",
+        "subscription",
+        "workflow-bot"
+      ],
+      "commit": "ce6817aed0cd1cfc6140d382871740921f23016d",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": ".github/workflows/update.yml",
+          "score": 3
+        },
+        {
+          "path": "README.md",
+          "score": 3
+        },
+        {
+          "path": "scripts/build.py",
+          "score": 9
+        },
+        {
+          "path": "scripts/kazumi.py",
+          "score": 7
+        },
+        {
+          "path": "scripts/tests/test_build.py",
+          "score": 10
+        },
+        {
+          "path": "sources/my-list.json",
+          "score": 1
+        },
+        {
+          "path": "subscription.json",
+          "score": 6
+        }
+      ],
+      "extracted_url_count": 4,
+      "files_scanned": 7,
+      "generated_source_files": [],
+      "platform": "github",
+      "repository": "Decmoe47/my-animeko-sources",
+      "score": 39,
+      "signals": [
+        "animeko",
+        "exportedmediasourcedatalist",
+        "factoryid",
+        "mediasources",
+        "searchconfig",
+        "web-selector"
+      ],
+      "url": "https://github.com/Decmoe47/my-animeko-sources"
+    },
+    {
+      "categories": [
         "aggregator",
         "generator",
         "subscription"
@@ -3344,6 +3400,6 @@
       "url": "https://github.com/zzq-zigong/animeko-source"
     }
   ],
-  "updated": "2026-12-03T01:08:54Z",
+  "updated": "2026-12-04T03:38:55Z",
   "version": 1
 }
