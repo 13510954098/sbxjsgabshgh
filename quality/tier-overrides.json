@@ -1,22 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:51:37Z",
-  "validUntil": "2026-12-18",
+  "generatedAt": "2026-12-05T12:41:15Z",
+  "validUntil": "2026-12-19",
   "evidence": {
-    "reportSha256": "90e1dbd3b9c02ca5c90f0600277298cf0c1d046176a758f58ff69ba731140741",
-    "reportGeneratedAt": "2026-12-04T04:51:18+00:00"
+    "reportSha256": "34bd778ed8cc4edec60a9536b1eaf8627f8a894b9859241e2230a2565d5b2106",
+    "reportGeneratedAt": "2026-12-05T12:40:56+00:00"
   },
   "overrides": [
-    {
-      "sourceId": "1e171755a9149ed278655113",
-      "configFingerprint": "ecca56a3c29c683feb0560d79f1ba250296ce332cdfadaf417b0f17463b376f6",
-      "officialTier": null,
-      "tier": 4,
-      "direction": "demote",
-      "evidenceCount": 3,
-      "medianScore": 85,
-      "transportSuccessRate": 0.0
-    },
     {
       "sourceId": "4ab988cdce236378e0edba4d",
       "configFingerprint": "7583bf5aa9909f11b4213bd3c399b4ea8237bb09a681d331f282f6c38909a08c",
@@ -56,16 +46,6 @@
       "evidenceCount": 4,
       "medianScore": 90.0,
       "transportSuccessRate": 0.75
-    },
-    {
-      "sourceId": "f3940cd73970b2cd7b3c1e7c",
-      "configFingerprint": "cd68d0696698c54ecba068386abc07d316f85a002d084412aa25515cc2ef1782",
-      "officialTier": null,
-      "tier": 4,
-      "direction": "demote",
-      "evidenceCount": 4,
-      "medianScore": 55.0,
-      "transportSuccessRate": 0.0
     }
   ]
 }
