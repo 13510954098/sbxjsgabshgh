@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "eb551a8e564d63b9ec6e5f89d22d19214f828554d5fa1578b72cd6e40a688fe5",
+      "sha256": "80ae5cf4b8d36b24149e60ecdadb9f8829e8fa11bd73e7157df74e2798cd8eb7",
       "url": "https://raw.githubusercontent.com/Decmoe47/my-animeko-sources/main/subscription.json"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "f6fc4056cc49baedc311b9086c607f86ef62e406b4103397632c425c21416965",
+      "sha256": "9e0d098d18a321a9c81ab4c30ee5780cda899a12680e580ee64d77bf039d3358",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -510,7 +510,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "76361ce41ed57c89aec365ddbcb1ff4a8657a405e92bb05e52790e391aea2cce",
+      "sha256": "82a83c6cd9307b86e35c345377af63f6ea3c7964bb8f838b728b0cad8004d4f6",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -529,7 +529,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "392f73e51c5c48a49b7d38d70f97381d59bdd275bcfad7da8dcc34a3c58767ee",
+      "sha256": "21cb38fa97cb3975e0090355771f0725b9cfe4b7363f4b5fa2fd7c671867b781",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -548,7 +548,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "405d60d9036dbd5ef23be773e23080f5a13021b5d4bd2dcf3d728c41f704acbd",
+      "sha256": "36d33fef036036addd948f2ecc722f48a1bfdf66093b6f672273b2b111fcc0f0",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -874,6 +874,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-04T03:38:55Z",
+  "updated": "2026-12-05T11:16:20Z",
   "version": 1
 }
