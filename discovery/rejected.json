@@ -440,25 +440,6 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-05",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "df70dd2c02c167c66109a1aea9d05bcb282fe49009b994d9fb10652c4354d580",
-      "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/sorani.json"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
         "github:sxp-simon/animeko-sources"
       ],
       "ok": false,
@@ -491,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "9e0d098d18a321a9c81ab4c30ee5780cda899a12680e580ee64d77bf039d3358",
+      "sha256": "659b7b493f6c3952a73a079a925dc29032f292e05550aa6fdf15c70e52565ac1",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -510,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "82a83c6cd9307b86e35c345377af63f6ea3c7964bb8f838b728b0cad8004d4f6",
+      "sha256": "f4de8508472bef5bafa811b8c03cd57023ef4c898f6bc5b138096e140cba4372",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -529,7 +510,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "21cb38fa97cb3975e0090355771f0725b9cfe4b7363f4b5fa2fd7c671867b781",
+      "sha256": "a61b1b20bc75a7b5e3ae1b2c6ed47b600581a10c2bc8d47260c85f223a37d87b",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -548,7 +529,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "36d33fef036036addd948f2ecc722f48a1bfdf66093b6f672273b2b111fcc0f0",
+      "sha256": "a8a1e3eabd49976870e057b155aadb418d56ee03fbc7158d07748f1c26285daf",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -686,120 +667,6 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-05",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "02265e6761a6f310e2d302ff52286713a47c83e1a813e3af154c929f1614cb36",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.2.0/app/shared/app-data/src/commonMain/kotlin/domain/media/fetch/MediaSourceManager.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-05",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "df2e5e153fa46d08711f24ab9342b3bf87388011cf594e1e8336207b12cb9f78",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.2.0/app/shared/app-data/src/commonMain/kotlin/domain/mediasource/web/SelectorMediaSource.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-05",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "18762cd6157d69232aaf70fa3581a7110db1f3a38dd2d64ea86d89cb29d41014",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.2.0/app/shared/ui-mediaselect/src/commonMain/kotlin/ui/mediafetch/MediaSelectorState.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-19",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "2ac2c63e486f9710442117ffeadbc1642a305b5bd8937183290e4fd255c7fb58",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.4.0-beta01/app/shared/app-data/src/commonMain/kotlin/domain/mediasource/jsonapi/JsonApiMediaSourceEngine.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-19",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "02783612bbbc8c0e1b164921d61684425406748861d34be46dd96332dadb4e54",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.4.0-beta01/app/shared/app-data/src/commonMain/kotlin/domain/mediasource/jsonapi/JsonApiSearchConfig.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
-        "github:memory1031/animeko-extra-sources"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-10-19",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "df825426aee53b6c84801f9047ab31f9fab7fdd87e32a6fe857524bfc03e09d6",
-      "url": "https://raw.githubusercontent.com/open-ani/animeko/v6.4.0-beta01/app/shared/app-data/src/commonMain/kotlin/domain/mediasource/subscription/MediaSourceSubscriptionUpdater.kt"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
         "github:crazybunqnq/animeko-sources"
       ],
       "ok": false,
@@ -874,6 +741,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-05T11:16:20Z",
+  "updated": "2026-12-06T10:59:06Z",
   "version": 1
 }

@@ -1,12 +1,12 @@
 {
   "analysis_mode": "static-only",
-  "candidates_checked": 67,
-  "candidates_extracted": 120,
-  "duration_s": 113.93,
+  "candidates_checked": 58,
+  "candidates_extracted": 111,
+  "duration_s": 105.48,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 1219836,
-    "platform_static_analysis": 3399776
+    "candidate_network": 1112166,
+    "platform_static_analysis": 3279593
   },
   "programs_identified": 40,
   "promoted": [],
@@ -58,14 +58,14 @@
     }
   ],
   "redundant_candidates": 12,
-  "regex_validations": 16,
-  "rejected_candidates": 47,
-  "repositories_discovered": 25,
-  "run_identity": "github:47513392043:1",
+  "regex_validations": 14,
+  "rejected_candidates": 40,
+  "repositories_discovered": 24,
+  "run_identity": "github:47641130509:1",
   "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-12-05T11:16:20Z",
-  "valid_candidates": 8,
+  "updated": "2026-12-06T10:59:06Z",
+  "valid_candidates": 6,
   "version": 1
 }
