@@ -208,7 +208,7 @@
       "overlap_items": 2,
       "probation": {
         "consecutive_successes": 0,
-        "first_seen": "2026-12-01",
+        "first_seen": "2026-12-07",
         "ready": false,
         "redundant": true,
         "stable_successes": 0,
@@ -218,7 +218,7 @@
       },
       "redundant": true,
       "sha256": "b6d17b1922cb2096d6afb197be57f11aa7c31c212dd84cff2b535bb8eadf1523",
-      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/606ceaec8f9c538a851079b25809b3a9bba2559b/backend-go/internal/anisubs/data/default-bt1.json"
+      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/298e6fc360fd179e5e7db278b281aa863a5af842/backend-go/internal/anisubs/data/default-bt1.json"
     },
     {
       "items": 19,
@@ -230,7 +230,7 @@
       "overlap_items": 19,
       "probation": {
         "consecutive_successes": 0,
-        "first_seen": "2026-12-01",
+        "first_seen": "2026-12-07",
         "ready": false,
         "redundant": true,
         "stable_successes": 0,
@@ -240,7 +240,7 @@
       },
       "redundant": true,
       "sha256": "515e6fba3e1cc7ebb2c588c5284ed2364208012d299fe399ecc78aabc39d5c54",
-      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/606ceaec8f9c538a851079b25809b3a9bba2559b/backend-go/internal/anisubs/data/default-css1.json"
+      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/298e6fc360fd179e5e7db278b281aa863a5af842/backend-go/internal/anisubs/data/default-css1.json"
     },
     {
       "items": 5,
@@ -265,6 +265,6 @@
       "url": "https://raw.githubusercontent.com/fujiemel/ani-subs/main/ani-subs.json"
     }
   ],
-  "updated": "2026-12-06T10:59:06Z",
+  "updated": "2026-12-07T12:13:45Z",
   "version": 1
 }
