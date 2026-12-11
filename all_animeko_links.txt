@@ -96,12 +96,12 @@ https://cdn.jsdelivr.net/gh/hanximeng/ani-subs@main/subs/bt1.json
 https://cdn.jsdelivr.net/gh/LiggMax/ani-subs@main/subs/bt1.json
 https://raw.githubusercontent.com/SAKURA862/AnimekoDataSource/main/my_bt.json
 https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json
-https://raw.githubusercontent.com/2572769996/animeko-source/main/source/ani.json
+https://raw.githubusercontent.com/2572769996/animeko-source/main/dist/all.json
 https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json
 https://raw.githubusercontent.com/w3352138076-arch/animeko-source/main/source/ani.json
 https://cdn.jsdelivr.net/gh/GoToThePast/AnimekoDataSource@main/dataSource.json
 https://cdn.jsdelivr.net/gh/SAKURA862/AnimekoDataSource@main/my_bt.json
-https://cdn.jsdelivr.net/gh/2572769996/animeko-source@main/source/ani.json
+https://cdn.jsdelivr.net/gh/2572769996/animeko-source@main/dist/all.json
 https://cdn.jsdelivr.net/gh/vioIetMiku/animeko-source@main/source/ani.json
 https://cdn.jsdelivr.net/gh/w3352138076-arch/animeko-source@main/source/ani.json
 https://gitee.com/w658/configs-online/raw/master/animeko-addup.json
