@@ -44,20 +44,6 @@
         }
       },
       {
-        "factoryId": "rss",
-        "version": 1,
-        "arguments": {
-          "name": "nyaa-里",
-          "description": "H~低调使用~",
-          "iconUrl": "https://gitee.com/wan0ge/extract-pure-links/raw/Ani_Pages/favicon/nyaa.si_H.png",
-          "searchConfig": {
-            "searchUrl": "https://sukebei.nyaa.si/?page=rss&q={keyword}&c=0_0&f=0",
-            "filterByEpisodeSort": true,
-            "filterBySubjectName": false
-          }
-        }
-      },
-      {
         "id": "animegarden",
         "factoryId": "rss",
         "version": 1,
@@ -92,7 +78,7 @@
         "version": 1,
         "arguments": {
           "name": "AnimeGarden.CN",
-          "description": "直连,动漫花园镜像站,网址:https://animes.garden/。2026-09-19 实测 RSS 正常返回。",
+          "description": "直连，动漫花园镜像站，网址：https://animes.garden/",
           "iconUrl": "https://gitee.com/JOJOC2H4/ani-source/raw/master/icon/AnimeGarden.svg",
           "searchConfig": {
             "searchUrl": "https://api.animes.garden/feed.xml?include={keyword}&type=动画",
@@ -213,19 +199,6 @@
         "factoryId": "rss",
         "version": 1,
         "arguments": {
-          "name": "末日動漫資源庫",
-          "description": "直连，末日動漫資源庫，网址：https://share.acgnx.cc/",
-          "iconUrl": "https://share.acgnx.cc/favicon.ico",
-          "searchConfig": {
-            "searchUrl": "https://share.acgnx.cc/rss-sort-1.xml?keyword={keyword}"
-          },
-          "tier": 2
-        }
-      },
-      {
-        "factoryId": "rss",
-        "version": 1,
-        "arguments": {
           "name": "ACG.RIP",
           "description": "直连，ACG.RIP镜像站，网址：https://acg.rip.codfish.top/",
           "iconUrl": "https://acg.rip.codfish.top/favicon.ico",
@@ -241,11 +214,38 @@
         "factoryId": "rss",
         "version": 1,
         "arguments": {
+          "name": "末日動漫資源庫",
+          "description": "直连，末日動漫資源庫，网址：https://share.acgnx.cc/",
+          "iconUrl": "https://share.acgnx.cc/favicon.ico",
+          "searchConfig": {
+            "searchUrl": "https://share.acgnx.cc/rss-sort-1.xml?keyword={keyword}"
+          },
+          "tier": 2
+        }
+      },
+      {
+        "factoryId": "rss",
+        "version": 1,
+        "arguments": {
           "name": "末日動漫資源庫[SE]",
           "description": "直连，末日動漫資源庫，网址：https://share.acgnx.se/",
           "iconUrl": "https://share.acgnx.se/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://share.acgnx.se/rss-sort-1.xml?keyword={keyword}"
+          },
+          "tier": 2
+        }
+      },
+      {
+        "factoryId": "rss",
+        "version": 1,
+        "arguments": {
+          "name": "nyaa-里",
+          "description": "H~低调使用~",
+          "iconUrl": "https://gitee.com/wan0ge/extract-pure-links/raw/Ani_Pages/favicon/nyaa.si_H.png",
+          "searchConfig": {
+            "searchUrl": "https://sukebei.nyaa.si/?page=rss&q={keyword}&c=0_0&f=0",
+            "filterByEpisodeSort": true
           },
           "tier": 2
         }
