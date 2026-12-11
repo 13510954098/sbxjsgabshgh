@@ -131,6 +131,13 @@ OUTPUT_KEEP_RATIO = 0.85
 MAX_DELETE_RATIO = 0.10
 MAX_GROWTH_RATIO = 1.00
 MAX_CUMULATIVE_DELETE_RATIO = 0.10
+# 累计内容基线是"永久"的：只增不减地记录历史发布过的条目指纹，任何一次动作替换掉
+# 其中超过 10% 就拒绝覆盖。代价是这个闸门没有出口——基线从 2026-08 建立后，正常
+# 上游更替会缓慢侵蚀它（到 12 月已积累 24/208），一旦越线就永久卡死，除非人工重置。
+# 因此保留"人工授权一次性重置"这条路径：由 workflow_dispatch 输入
+# rebaseline_max_replaced 显式传入本轮允许替换的条目数上限，跑完即把基线推进到本轮
+# 产物，授权只对这一次生效（后续运行不再带该输入）。默认空=不授权。
+REBASELINE_ENV = "ANIMEKO_REBASELINE_MAX_REPLACED"
 NEW_ITEM_CONCENTRATION_MIN = 20
 MAX_NEW_ITEM_SOURCE_SHARE = 0.60
 MAX_STALE_RATIO = 0.50
@@ -2746,6 +2753,44 @@ def _anchor_guard_problems(anchor: dict, new_outputs: dict) -> list[str]:
     return []
 
 
+def _rebaseline_budget() -> int:
+    raw = os.environ.get(REBASELINE_ENV, "").strip()
+    if not raw:
+        return 0
+    try:
+        budget = int(raw)
+    except ValueError:
+        return 0
+    return budget if 1 <= budget <= MAX_TOTAL_CANDIDATES else 0
+
+
+def _anchor_removed_count(anchor, new_outputs) -> int | None:
+    if not _guard_anchor_valid(anchor):
+        return None
+    old_fingerprints = set(anchor["fingerprints"])
+    new_fingerprints = set(_make_guard_anchor(new_outputs)["fingerprints"])
+    return len(old_fingerprints - new_fingerprints)
+
+
+def _anchor_guard_with_rebaseline(anchor: dict, outputs: dict):
+    """跑累计基线闸门；若本次带人工授权且替换量在授权额度内，接受并把基线推进。
+
+    推进之后基线就是本轮产物，因此同一批替换不会被反复要求授权；下一次要再动
+    基线，还得重新显式传输入。
+    """
+    problems = _anchor_guard_problems(anchor, outputs)
+    if not problems:
+        return anchor, []
+    budget = _rebaseline_budget()
+    removed = _anchor_removed_count(anchor, outputs)
+    if budget and removed is not None and 0 < removed <= budget:
+        print(f"⚠️ 累计内容基线按人工授权一次性重置：替换 {removed} 项 / 额度 {budget} 项")
+        return _make_guard_anchor(outputs, anchor["created"]), []
+    if budget and removed is not None and removed > budget:
+        problems.append(f"[P0-2] 一次性重置额度不足：需替换 {removed} 项 > 授权 {budget} 项")
+    return anchor, problems
+
+
 def _integrity_state(total_sources: int, fresh_sources: int, stale_sources: int,
                      failed_sources: int) -> tuple[str, list[str]]:
     reasons = []
@@ -3202,7 +3247,8 @@ def main():
         else:
             guard_anchor = _migrate_guard_anchor_tier_policies(
                 guard_anchor, old_outputs, tier_policies)
-            anchor_problems = _anchor_guard_problems(guard_anchor, outputs)
+            guard_anchor, anchor_problems = _anchor_guard_with_rebaseline(
+                guard_anchor, outputs)
     else:
         guard_anchor = _make_guard_anchor(outputs)
         anchor_problems = []
@@ -5561,6 +5607,46 @@ def run_selftests():
             permanent = _make_guard_anchor({"all.json": original},
                                            int(time.time()) - 3650 * 86400)
             self.assertTrue(_guard_anchor_valid(permanent))
+
+        def test_cumulative_guard_rebaseline_is_explicit_and_one_shot(self):
+            def mk(i):
+                return {"factoryId": "web-selector", "version": 2,
+                        "arguments": {"name": f"B{i}", "description": "",
+                                      "searchConfig": {"searchUrl": f"https://b{i}.com"}}}
+            original = [mk(i) for i in range(100)]
+            anchor = _make_guard_anchor({"all.json": original})
+            churned = copy.deepcopy(original)
+            for item in churned[:11]:
+                item["arguments"]["description"] = "changed"
+            outputs = {"all.json": churned}
+
+            # 没有授权时照旧拒绝
+            with mock.patch.dict(os.environ, {REBASELINE_ENV: ""}):
+                self.assertEqual(_rebaseline_budget(), 0)
+                kept, problems = _anchor_guard_with_rebaseline(anchor, outputs)
+                self.assertTrue(any("累计内容替换" in p for p in problems))
+                self.assertIs(kept, anchor)
+
+            # 授权额度不足：继续拒绝，并说明差多少
+            with mock.patch.dict(os.environ, {REBASELINE_ENV: "10"}):
+                _, problems = _anchor_guard_with_rebaseline(copy.deepcopy(anchor), outputs)
+                self.assertTrue(any("额度不足" in p for p in problems), problems)
+
+            # 授权额度足够：放行，且基线推进到本轮产物（同批次不会二次要求授权）
+            with mock.patch.dict(os.environ, {REBASELINE_ENV: "30"}):
+                kept, problems = _anchor_guard_with_rebaseline(copy.deepcopy(anchor), outputs)
+                self.assertEqual(problems, [])
+                self.assertEqual(kept["created"], anchor["created"])
+                self.assertEqual(set(kept["fingerprints"]),
+                                 set(_make_guard_anchor(outputs)["fingerprints"]))
+                self.assertEqual(_anchor_guard_with_rebaseline(kept, outputs)[1], [])
+
+            # 非法额度一律按未授权处理
+            for bad in ("0", "-5", "abc", "99999999999"):
+                with mock.patch.dict(os.environ, {REBASELINE_ENV: bad}):
+                    self.assertEqual(_rebaseline_budget(), 0, bad)
+                    self.assertTrue(_anchor_guard_with_rebaseline(
+                        copy.deepcopy(anchor), outputs)[1])
 
         @mock.patch.object(requests, "Session")
         def test_github_api_always_ignores_env_proxy(self, session_cls):
