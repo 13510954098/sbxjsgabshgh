@@ -2,11 +2,11 @@
   "analysis_mode": "static-only",
   "candidates_checked": 67,
   "candidates_extracted": 110,
-  "duration_s": 121.59,
+  "duration_s": 122.37,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 1405151,
-    "platform_static_analysis": 3225496
+    "candidate_network": 1405725,
+    "platform_static_analysis": 3231277
   },
   "programs_identified": 40,
   "promoted": [],
@@ -57,15 +57,15 @@
       "repository": "qwerzxcva/pilinara-animeko-features"
     }
   ],
-  "redundant_candidates": 21,
+  "redundant_candidates": 22,
   "regex_validations": 23,
   "rejected_candidates": 38,
   "repositories_discovered": 23,
-  "run_identity": "github:48811221929:1",
+  "run_identity": "github:48850215231:1",
   "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-12-11T15:16:45Z",
-  "valid_candidates": 8,
+  "updated": "2026-12-11T18:45:01Z",
+  "valid_candidates": 7,
   "version": 1
 }

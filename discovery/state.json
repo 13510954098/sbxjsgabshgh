@@ -1444,8 +1444,8 @@
       "last_error": null,
       "last_items": 16,
       "last_latency": null,
-      "last_new_items": 4,
-      "last_overlap_items": 12,
+      "last_new_items": 1,
+      "last_overlap_items": 15,
       "last_seen": "2026-12-11",
       "last_sha256": null,
       "max_program_score": 0,
@@ -2835,8 +2835,8 @@
       "last_error": null,
       "last_items": 7,
       "last_latency": null,
-      "last_new_items": 2,
-      "last_overlap_items": 5,
+      "last_new_items": 0,
+      "last_overlap_items": 7,
       "last_seen": "2026-12-11",
       "last_sha256": null,
       "max_program_score": 0,
@@ -2875,9 +2875,9 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "redundant": false,
+      "redundant": true,
       "stable_successes": 0,
-      "status": "valid",
+      "status": "redundant",
       "successful_runs": 0,
       "trusted_evidence": false,
       "trusted_provenance": []
@@ -7681,6 +7681,6 @@
     }
   },
   "promoted": [],
-  "updated": "2026-12-11T15:17:04Z",
+  "updated": "2026-12-11T18:45:25Z",
   "version": 2
 }

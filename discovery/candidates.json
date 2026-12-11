@@ -2,12 +2,12 @@
   "candidates": [
     {
       "items": 16,
-      "new_items": 4,
+      "new_items": 1,
       "observed_by": [
         "github:decmoe47/my-animeko-sources"
       ],
       "ok": true,
-      "overlap_items": 12,
+      "overlap_items": 15,
       "probation": {
         "consecutive_successes": 0,
         "first_seen": "2026-12-04",
@@ -153,30 +153,8 @@
       "redundant": false,
       "sha256": "9879f324647a9f786d492a4cdecaae0bf812f3d394bee7422771258ed5fe2423",
       "url": "https://raw.githubusercontent.com/I-want-it-I-got-it/kazumi-animeko-sub/main/kazumi-animeko-sub.json"
-    },
-    {
-      "items": 7,
-      "new_items": 2,
-      "observed_by": [
-        "github:sxp-simon/animeko-sources"
-      ],
-      "ok": true,
-      "overlap_items": 5,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-11-01",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "redundant": false,
-      "sha256": "7f15db003e4808d8cb6997ee378a477ebf38223eef81a64e330bbc06628ceea8",
-      "url": "https://raw.githubusercontent.com/SXP-Simon/animeko-sources/main/helian.json"
     }
   ],
-  "updated": "2026-12-11T15:16:45Z",
+  "updated": "2026-12-11T18:45:01Z",
   "version": 1
 }
