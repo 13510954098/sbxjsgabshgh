@@ -392,37 +392,37 @@ def _client_versions_problem(value) -> str | None:
     return None
 
 
-# Opaque client-side annotations upstream started shipping in 2026-12, e.g.
-# `"tags": ["hls-ads"]` marking a source whose HLS streams carry ads. The
-# vocabulary belongs to upstream, so we check shape only and never treat an
-# unfamiliar tag as a reason to drop an entry.
-_TAG_SAFE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
-
-
+# `"tags": ["hls-ads"]` — a first-class field of Animeko's subscription item
+# (`ExportedMediaSourceData.tags`), maintained by whoever writes the
+# subscription. The client acts on known tags and ignores unknown ones, so the
+# vocabulary is not ours to pin: no charset allowlist, only the bounds below.
 def _tags_problem(value) -> str | None:
-    """Check the upstream ``tags`` annotation list by shape, not vocabulary.
+    """Check the upstream ``tags`` list by shape, never by vocabulary.
 
     css1.json gained item-level ``tags`` on 2026-12. The item allowlist did not
     know the field, six entries went invalid, the tier-0 default subscription
     dropped below MIN_SOURCE_ITEM_VALID_RATIO, and losing its entries tripped
     the 10% content-replacement fuse — a full publish stall caused entirely by
-    client-side metadata we never act on.
+    a field we only forward.
 
-    Tags are forwarded untouched to the client, so the only things worth
-    rejecting are values that are unusable or unsafe to propagate: a non-list,
-    too many tags, or tokens that are not short plain identifiers.
+    Upstream's own rule is "已知的标签见 MediaSourceTags, 不认识的忽略", and the
+    values are third-party-maintained and can never be renamed. So rejecting a
+    tag for spelling would be this same outage waiting to happen again: a tag
+    like `无弹幕` or `ads:hls` must not cost us the entry. Only unusable or
+    unsafe values are refused — a non-list, too many tags, non-strings, empty
+    strings, over-long tokens, and control characters.
     """
     if not isinstance(value, list):
         return "tags 非列表"
     if len(value) > MAX_TAGS:
         return f"tags 条目过多: {len(value)}"
     for index, tag in enumerate(value):
-        if not isinstance(tag, str) or not tag:
+        if not isinstance(tag, str) or not tag.strip():
             return f"tags[{index}] 非字符串或为空"
         if len(tag) > MAX_LEN_TAG:
             return f"tags[{index}] 超长"
-        if not _TAG_SAFE_RE.match(tag):
-            return f"tags[{index}] 含非法字符"
+        if _has_control_chars(tag):
+            return f"tags[{index}] 含控制字符"
     return None
 
 
@@ -5981,13 +5981,17 @@ def run_selftests():
                 probe["tags"] = value
                 return validate_item(normalize_item(probe))
 
+            # Tags are third-party-maintained and cannot be renamed upstream, so
+            # unknown spellings (Chinese, namespaced) must stay valid: an entry
+            # is never worth losing over tag vocabulary.
             for accepted in (["hls-ads"], [], ["hls-ads", "no-danmaku"],
+                             ["无弹幕"], ["ads:hls"], ["hls ads"],
                              ["x" * MAX_LEN_TAG], ["tag-%d" % i for i in range(MAX_TAGS)]):
                 ok, problems = with_tags(accepted)
                 self.assertTrue(ok, f"{accepted!r} 应被接受，却报 {problems}")
 
-            for rejected in ("hls-ads", {"t": 1}, [1], [""], [None], [True],
-                             ["hls ads"], ["<script>"], ["a\nb"],
+            for rejected in ("hls-ads", {"t": 1}, [1], [""], ["   "], [None], [True],
+                             ["a\nb"], ["a\x00b"],
                              ["a" * (MAX_LEN_TAG + 1)],
                              ["t%d" % i for i in range(MAX_TAGS + 1)]):
                 ok, _ = with_tags(rejected)
