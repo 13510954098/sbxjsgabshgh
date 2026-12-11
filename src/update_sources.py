@@ -181,7 +181,8 @@ KNOWN_OBJECT_FIELDS = ("selectorSubjectFormatA", "selectorSubjectFormatIndexed",
 KNOWN_PLAIN_STRING_FIELDS = ("rawBaseUrl", "subjectFormatId", "channelFormatId",
                              "defaultResolution", "defaultSubtitleLanguage", "cookies",
                              "referer", "userAgent", "linkTemplate")
-ALLOWED_ITEM_FIELDS = frozenset(("id", "clientVersions", "factoryId", "version", "arguments"))
+ALLOWED_ITEM_FIELDS = frozenset(("id", "clientVersions", "factoryId", "version", "arguments",
+                                 "tags"))
 ALLOWED_ARGUMENT_FIELDS = frozenset(("name", "description", "iconUrl", "searchConfig", "tier",
                                      "channelTiers", "rssUrl", "searchUrl"))
 ALLOWED_SEARCH_CONFIG_FIELDS = frozenset(
@@ -192,6 +193,8 @@ ALLOWED_SEARCH_CONFIG_FIELDS = frozenset(
 
 MAX_LEN_NAME = 200
 MAX_LEN_CLIENT_VERSIONS = 100
+MAX_LEN_TAG = 40
+MAX_TAGS = 16
 MAX_LEN_DESC = 1000
 MAX_LEN_SELECTOR = 500
 MAX_LEN_REGEX = 500
@@ -386,6 +389,40 @@ def _client_versions_problem(value) -> str | None:
         return "clientVersions 含控制字符"
     if not _CLIENT_VERSIONS_SAFE_RE.match(value.strip()):
         return "clientVersions 含非法字符"
+    return None
+
+
+# Opaque client-side annotations upstream started shipping in 2026-12, e.g.
+# `"tags": ["hls-ads"]` marking a source whose HLS streams carry ads. The
+# vocabulary belongs to upstream, so we check shape only and never treat an
+# unfamiliar tag as a reason to drop an entry.
+_TAG_SAFE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+
+
+def _tags_problem(value) -> str | None:
+    """Check the upstream ``tags`` annotation list by shape, not vocabulary.
+
+    css1.json gained item-level ``tags`` on 2026-12. The item allowlist did not
+    know the field, six entries went invalid, the tier-0 default subscription
+    dropped below MIN_SOURCE_ITEM_VALID_RATIO, and losing its entries tripped
+    the 10% content-replacement fuse — a full publish stall caused entirely by
+    client-side metadata we never act on.
+
+    Tags are forwarded untouched to the client, so the only things worth
+    rejecting are values that are unusable or unsafe to propagate: a non-list,
+    too many tags, or tokens that are not short plain identifiers.
+    """
+    if not isinstance(value, list):
+        return "tags 非列表"
+    if len(value) > MAX_TAGS:
+        return f"tags 条目过多: {len(value)}"
+    for index, tag in enumerate(value):
+        if not isinstance(tag, str) or not tag:
+            return f"tags[{index}] 非字符串或为空"
+        if len(tag) > MAX_LEN_TAG:
+            return f"tags[{index}] 超长"
+        if not _TAG_SAFE_RE.match(tag):
+            return f"tags[{index}] 含非法字符"
     return None
 
 
@@ -1332,6 +1369,10 @@ def validate_item(m) -> tuple[bool, list[str]]:
         client_versions_problem = _client_versions_problem(m.get("clientVersions"))
         if client_versions_problem:
             problems.append(client_versions_problem)
+    if "tags" in m:
+        tags_problem = _tags_problem(m.get("tags"))
+        if tags_problem:
+            problems.append(tags_problem)
     factory_id = m.get("factoryId")
     version = m.get("version")
     if factory_id not in ALLOWED_FACTORY:
@@ -5920,6 +5961,39 @@ def run_selftests():
                 self.assertFalse(ok, f"{rejected!r} 应被拒绝")
 
             # The field stays optional, and an item without it is untouched.
+            ok, problems = validate_item(normalize_item(json.loads(json.dumps(base))))
+            self.assertTrue(ok, problems)
+
+        def test_item_tags_accepted_and_shape_checked(self):
+            # Regression guard for the 2026-11-29 publish stall. Upstream added
+            # item-level `tags: ["hls-ads"]` six entries into css1.json; the item
+            # allowlist rejected them, the tier-0 default subscription fell below
+            # MIN_SOURCE_ITEM_VALID_RATIO, and dropping its entries tripped the
+            # 10% content-replacement fuse. A publication froze on metadata we
+            # only forward, never execute — so validate shape, not vocabulary.
+            fixture_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tests", "fixtures")
+            with open(os.path.join(fixture_dir, "animeko-css1-schema-v2.json"), "rb") as fixture:
+                payload = json.loads(fixture.read())
+            base = next(m for m in payload["mediaSources"] if m.get("id") == "girigiri-ai-dongman")
+
+            def with_tags(value):
+                probe = json.loads(json.dumps(base))
+                probe["tags"] = value
+                return validate_item(normalize_item(probe))
+
+            for accepted in (["hls-ads"], [], ["hls-ads", "no-danmaku"],
+                             ["x" * MAX_LEN_TAG], ["tag-%d" % i for i in range(MAX_TAGS)]):
+                ok, problems = with_tags(accepted)
+                self.assertTrue(ok, f"{accepted!r} 应被接受，却报 {problems}")
+
+            for rejected in ("hls-ads", {"t": 1}, [1], [""], [None], [True],
+                             ["hls ads"], ["<script>"], ["a\nb"],
+                             ["a" * (MAX_LEN_TAG + 1)],
+                             ["t%d" % i for i in range(MAX_TAGS + 1)]):
+                ok, _ = with_tags(rejected)
+                self.assertFalse(ok, f"{rejected!r} 应被拒绝")
+
+            # Absent field keeps the item untouched.
             ok, problems = validate_item(normalize_item(json.loads(json.dumps(base))))
             self.assertTrue(ok, problems)
 
