@@ -171,17 +171,18 @@ SELECTOR_FIELDS = ("selectLists", "selectNames", "selectLinks", "selectEpisodes"
 KNOWN_BOOL_FIELDS = ("searchUseOnlyFirstWord", "searchRemoveSpecial", "filterByEpisodeSort",
                      "filterBySubjectName", "preferShorterName", "preferShortest",
                      "distinguishSubjectName", "distinguishChannelName", "enableNestedUrl",
-                     "scanDomMediaUrls", "scanInlineScriptUrls")
+                     "scanDomMediaUrls", "scanInlineScriptUrls", "enabled")
 KNOWN_INT_FIELDS = ("searchUseSubjectNamesCount", "requestInterval", "searchCacheTtl")
 KNOWN_STRING_LIST_FIELDS = ("onlySupportsPlayers",)
 KNOWN_OBJECT_FIELDS = ("selectorSubjectFormatA", "selectorSubjectFormatIndexed",
                        "selectorSubjectFormatJsonPathIndexed", "selectorChannelFormatFlattened",
                        "selectorChannelFormatNoChannel", "selectMedia", "matchVideo",
-                       "addHeadersToVideo")
+                       "addHeadersToVideo", "autoMatch")
 KNOWN_PLAIN_STRING_FIELDS = ("rawBaseUrl", "subjectFormatId", "channelFormatId",
                              "defaultResolution", "defaultSubtitleLanguage", "cookies",
                              "referer", "userAgent", "linkTemplate")
-ALLOWED_ITEM_FIELDS = frozenset(("id", "clientVersions", "factoryId", "version", "arguments"))
+ALLOWED_ITEM_FIELDS = frozenset(("id", "clientVersions", "factoryId", "version", "arguments",
+                                 "tags"))
 ALLOWED_ARGUMENT_FIELDS = frozenset(("name", "description", "iconUrl", "searchConfig", "tier",
                                      "channelTiers", "rssUrl", "searchUrl"))
 ALLOWED_SEARCH_CONFIG_FIELDS = frozenset(
@@ -192,6 +193,8 @@ ALLOWED_SEARCH_CONFIG_FIELDS = frozenset(
 
 MAX_LEN_NAME = 200
 MAX_LEN_CLIENT_VERSIONS = 100
+MAX_LEN_TAG = 40
+MAX_TAGS = 16
 MAX_LEN_DESC = 1000
 MAX_LEN_SELECTOR = 500
 MAX_LEN_REGEX = 500
@@ -386,6 +389,40 @@ def _client_versions_problem(value) -> str | None:
         return "clientVersions 含控制字符"
     if not _CLIENT_VERSIONS_SAFE_RE.match(value.strip()):
         return "clientVersions 含非法字符"
+    return None
+
+
+# `"tags": ["hls-ads"]` — a first-class field of Animeko's subscription item
+# (`ExportedMediaSourceData.tags`), maintained by whoever writes the
+# subscription. The client acts on known tags and ignores unknown ones, so the
+# vocabulary is not ours to pin: no charset allowlist, only the bounds below.
+def _tags_problem(value) -> str | None:
+    """Check the upstream ``tags`` list by shape, never by vocabulary.
+
+    css1.json gained item-level ``tags`` on 2026-12. The item allowlist did not
+    know the field, six entries went invalid, the tier-0 default subscription
+    dropped below MIN_SOURCE_ITEM_VALID_RATIO, and losing its entries tripped
+    the 10% content-replacement fuse — a full publish stall caused entirely by
+    a field we only forward.
+
+    Upstream's own rule is "已知的标签见 MediaSourceTags, 不认识的忽略", and the
+    values are third-party-maintained and can never be renamed. So rejecting a
+    tag for spelling would be this same outage waiting to happen again: a tag
+    like `无弹幕` or `ads:hls` must not cost us the entry. Only unusable or
+    unsafe values are refused — a non-list, too many tags, non-strings, empty
+    strings, over-long tokens, and control characters.
+    """
+    if not isinstance(value, list):
+        return "tags 非列表"
+    if len(value) > MAX_TAGS:
+        return f"tags 条目过多: {len(value)}"
+    for index, tag in enumerate(value):
+        if not isinstance(tag, str) or not tag.strip():
+            return f"tags[{index}] 非字符串或为空"
+        if len(tag) > MAX_LEN_TAG:
+            return f"tags[{index}] 超长"
+        if _has_control_chars(tag):
+            return f"tags[{index}] 含控制字符"
     return None
 
 
@@ -1332,6 +1369,10 @@ def validate_item(m) -> tuple[bool, list[str]]:
         client_versions_problem = _client_versions_problem(m.get("clientVersions"))
         if client_versions_problem:
             problems.append(client_versions_problem)
+    if "tags" in m:
+        tags_problem = _tags_problem(m.get("tags"))
+        if tags_problem:
+            problems.append(tags_problem)
     factory_id = m.get("factoryId")
     version = m.get("version")
     if factory_id not in ALLOWED_FACTORY:
@@ -1396,6 +1437,11 @@ def validate_item(m) -> tuple[bool, list[str]]:
     def check_lengths(obj):
         if isinstance(obj, dict):
             for k, v in obj.items():
+                # `null` 表示"未设置"：客户端这些字段大多可空 (如
+                # selectorSubjectFormatA.linkTemplate: String?)，把它当类型错误会让
+                # 整条失效。空值不携带任何配置，跳过即可。
+                if v is None:
+                    continue
                 if k not in ALLOWED_SEARCH_CONFIG_FIELDS:
                     problems.append(f"未知 searchConfig 字段 {name}: {k}")
                     check_lengths(v)
@@ -5922,6 +5968,83 @@ def run_selftests():
             # The field stays optional, and an item without it is untouched.
             ok, problems = validate_item(normalize_item(json.loads(json.dumps(base))))
             self.assertTrue(ok, problems)
+
+        def test_item_tags_accepted_and_shape_checked(self):
+            # Regression guard for the 2026-11-29 publish stall. Upstream added
+            # item-level `tags: ["hls-ads"]` six entries into css1.json; the item
+            # allowlist rejected them, the tier-0 default subscription fell below
+            # MIN_SOURCE_ITEM_VALID_RATIO, and dropping its entries tripped the
+            # 10% content-replacement fuse. A publication froze on metadata we
+            # only forward, never execute — so validate shape, not vocabulary.
+            fixture_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tests", "fixtures")
+            with open(os.path.join(fixture_dir, "animeko-css1-schema-v2.json"), "rb") as fixture:
+                payload = json.loads(fixture.read())
+            base = next(m for m in payload["mediaSources"] if m.get("id") == "girigiri-ai-dongman")
+
+            def with_tags(value):
+                probe = json.loads(json.dumps(base))
+                probe["tags"] = value
+                return validate_item(normalize_item(probe))
+
+            # Tags are third-party-maintained and cannot be renamed upstream, so
+            # unknown spellings (Chinese, namespaced) must stay valid: an entry
+            # is never worth losing over tag vocabulary.
+            for accepted in (["hls-ads"], [], ["hls-ads", "no-danmaku"],
+                             ["无弹幕"], ["ads:hls"], ["hls ads"],
+                             ["x" * MAX_LEN_TAG], ["tag-%d" % i for i in range(MAX_TAGS)]):
+                ok, problems = with_tags(accepted)
+                self.assertTrue(ok, f"{accepted!r} 应被接受，却报 {problems}")
+
+            for rejected in ("hls-ads", {"t": 1}, [1], [""], ["   "], [None], [True],
+                             ["a\nb"], ["a\x00b"],
+                             ["a" * (MAX_LEN_TAG + 1)],
+                             ["t%d" % i for i in range(MAX_TAGS + 1)]):
+                ok, _ = with_tags(rejected)
+                self.assertFalse(ok, f"{rejected!r} 应被拒绝")
+
+            # Absent field keeps the item untouched.
+            ok, problems = validate_item(normalize_item(json.loads(json.dumps(base))))
+            self.assertTrue(ok, problems)
+
+        def test_auto_match_object_and_nullable_fields(self):
+            # Regression guard for the third stall of the same family (run #479):
+            # upstream 6.2 moved the search options into `searchConfig.autoMatch`
+            # and writes `linkTemplate: null` inside the subject format configs.
+            # Both were read as errors, so wan0ge's H.json went 1/4 and counted
+            # as a hard failure on every one of its mirror URLs.
+            fixture_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tests", "fixtures")
+            with open(os.path.join(fixture_dir, "animeko-css1-schema-v2.json"), "rb") as fixture:
+                payload = json.loads(fixture.read())
+            base = next(m for m in payload["mediaSources"] if m.get("id") == "girigiri-ai-dongman")
+
+            auto_match = {
+                "enabled": True, "searchUseOnlyFirstWord": False, "searchRemoveSpecial": True,
+                "searchUseSubjectNamesCount": 3, "preferShorterName": True,
+                "filterBySubjectName": False, "filterByEpisodeSort": False,
+            }
+
+            def probe(mutate):
+                item = json.loads(json.dumps(base))
+                mutate(item["arguments"]["searchConfig"])
+                return validate_item(normalize_item(item))
+
+            ok, problems = probe(lambda sc: sc.setdefault("autoMatch", dict(auto_match)))
+            self.assertTrue(ok, problems)
+
+            # The 6.2 object legitimately coexists with the legacy flat keys.
+            ok, problems = probe(lambda sc: sc.update(auto_match, autoMatch=dict(auto_match)))
+            self.assertTrue(ok, problems)
+
+            # A null value means "not set" — linkTemplate is String? in the client.
+            ok, problems = probe(lambda sc: sc.setdefault("selectorSubjectFormatA", {}).update(
+                linkTemplate=None))
+            self.assertTrue(ok, problems)
+
+            # The object itself still has to be an object, and bools stay bools.
+            for bad in (True, "autoMatch", [1], {"enabled": "yes"},
+                        {"searchUseSubjectNamesCount": "3"}, {"searchUseSubjectNamesCount": 0}):
+                ok, _ = probe(lambda sc, bad=bad: sc.update(autoMatch=bad))
+                self.assertFalse(ok, f"autoMatch={bad!r} 应被拒绝")
 
         def test_streaming_output_limit(self):
             import tempfile
