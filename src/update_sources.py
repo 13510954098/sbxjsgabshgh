@@ -171,13 +171,13 @@ SELECTOR_FIELDS = ("selectLists", "selectNames", "selectLinks", "selectEpisodes"
 KNOWN_BOOL_FIELDS = ("searchUseOnlyFirstWord", "searchRemoveSpecial", "filterByEpisodeSort",
                      "filterBySubjectName", "preferShorterName", "preferShortest",
                      "distinguishSubjectName", "distinguishChannelName", "enableNestedUrl",
-                     "scanDomMediaUrls", "scanInlineScriptUrls")
+                     "scanDomMediaUrls", "scanInlineScriptUrls", "enabled")
 KNOWN_INT_FIELDS = ("searchUseSubjectNamesCount", "requestInterval", "searchCacheTtl")
 KNOWN_STRING_LIST_FIELDS = ("onlySupportsPlayers",)
 KNOWN_OBJECT_FIELDS = ("selectorSubjectFormatA", "selectorSubjectFormatIndexed",
                        "selectorSubjectFormatJsonPathIndexed", "selectorChannelFormatFlattened",
                        "selectorChannelFormatNoChannel", "selectMedia", "matchVideo",
-                       "addHeadersToVideo")
+                       "addHeadersToVideo", "autoMatch")
 KNOWN_PLAIN_STRING_FIELDS = ("rawBaseUrl", "subjectFormatId", "channelFormatId",
                              "defaultResolution", "defaultSubtitleLanguage", "cookies",
                              "referer", "userAgent", "linkTemplate")
@@ -1437,6 +1437,11 @@ def validate_item(m) -> tuple[bool, list[str]]:
     def check_lengths(obj):
         if isinstance(obj, dict):
             for k, v in obj.items():
+                # `null` 表示"未设置"：客户端这些字段大多可空 (如
+                # selectorSubjectFormatA.linkTemplate: String?)，把它当类型错误会让
+                # 整条失效。空值不携带任何配置，跳过即可。
+                if v is None:
+                    continue
                 if k not in ALLOWED_SEARCH_CONFIG_FIELDS:
                     problems.append(f"未知 searchConfig 字段 {name}: {k}")
                     check_lengths(v)
@@ -6000,6 +6005,46 @@ def run_selftests():
             # Absent field keeps the item untouched.
             ok, problems = validate_item(normalize_item(json.loads(json.dumps(base))))
             self.assertTrue(ok, problems)
+
+        def test_auto_match_object_and_nullable_fields(self):
+            # Regression guard for the third stall of the same family (run #479):
+            # upstream 6.2 moved the search options into `searchConfig.autoMatch`
+            # and writes `linkTemplate: null` inside the subject format configs.
+            # Both were read as errors, so wan0ge's H.json went 1/4 and counted
+            # as a hard failure on every one of its mirror URLs.
+            fixture_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tests", "fixtures")
+            with open(os.path.join(fixture_dir, "animeko-css1-schema-v2.json"), "rb") as fixture:
+                payload = json.loads(fixture.read())
+            base = next(m for m in payload["mediaSources"] if m.get("id") == "girigiri-ai-dongman")
+
+            auto_match = {
+                "enabled": True, "searchUseOnlyFirstWord": False, "searchRemoveSpecial": True,
+                "searchUseSubjectNamesCount": 3, "preferShorterName": True,
+                "filterBySubjectName": False, "filterByEpisodeSort": False,
+            }
+
+            def probe(mutate):
+                item = json.loads(json.dumps(base))
+                mutate(item["arguments"]["searchConfig"])
+                return validate_item(normalize_item(item))
+
+            ok, problems = probe(lambda sc: sc.setdefault("autoMatch", dict(auto_match)))
+            self.assertTrue(ok, problems)
+
+            # The 6.2 object legitimately coexists with the legacy flat keys.
+            ok, problems = probe(lambda sc: sc.update(auto_match, autoMatch=dict(auto_match)))
+            self.assertTrue(ok, problems)
+
+            # A null value means "not set" — linkTemplate is String? in the client.
+            ok, problems = probe(lambda sc: sc.setdefault("selectorSubjectFormatA", {}).update(
+                linkTemplate=None))
+            self.assertTrue(ok, problems)
+
+            # The object itself still has to be an object, and bools stay bools.
+            for bad in (True, "autoMatch", [1], {"enabled": "yes"},
+                        {"searchUseSubjectNamesCount": "3"}, {"searchUseSubjectNamesCount": 0}):
+                ok, _ = probe(lambda sc, bad=bad: sc.update(autoMatch=bad))
+                self.assertFalse(ok, f"autoMatch={bad!r} 应被拒绝")
 
         def test_streaming_output_limit(self):
             import tempfile
