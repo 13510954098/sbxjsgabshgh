@@ -2,11 +2,11 @@
   "analysis_mode": "static-only",
   "candidates_checked": 67,
   "candidates_extracted": 110,
-  "duration_s": 122.37,
+  "duration_s": 127.77,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 1405725,
-    "platform_static_analysis": 3231277
+    "candidate_network": 1405969,
+    "platform_static_analysis": 3233247
   },
   "programs_identified": 40,
   "promoted": [],
@@ -61,11 +61,11 @@
   "regex_validations": 23,
   "rejected_candidates": 38,
   "repositories_discovered": 23,
-  "run_identity": "github:48850215231:1",
+  "run_identity": "github:49003529835:1",
   "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-12-11T18:45:01Z",
+  "updated": "2026-12-12T17:26:52Z",
   "valid_candidates": 7,
   "version": 1
 }
