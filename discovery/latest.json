@@ -1,35 +1,71 @@
 {
   "analysis_mode": "static-only",
-  "candidates_checked": 51,
-  "candidates_extracted": 100,
-  "duration_s": 314.56,
+  "candidates_checked": 67,
+  "candidates_extracted": 110,
+  "duration_s": 127.77,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 3121282,
-    "platform_static_analysis": 23556826
+    "candidate_network": 1405969,
+    "platform_static_analysis": 3233247
   },
-  "programs_identified": 28,
+  "programs_identified": 40,
   "promoted": [],
   "provider_errors": [
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "github-code"
+    },
+    {
+      "error": "http-429",
+      "provider": "codeberg"
+    },
+    {
+      "error": "http-429",
+      "provider": "codeberg"
+    },
+    {
+      "error": "http-429",
+      "provider": "codeberg"
+    },
     {
       "error": "error-b21f78e614237667",
       "provider": "brave-web"
     },
     {
-      "error": "http-422",
+      "error": "http-409",
       "provider": "github",
-      "repository": "TNXG/selfani"
+      "repository": "qwerzxcva/pilinara-animeko-features"
     }
   ],
-  "redundant_candidates": 12,
-  "regex_validations": 13,
-  "rejected_candidates": 34,
-  "repositories_discovered": 27,
-  "run_identity": "github:35320341425:1",
-  "snapshot_complete": true,
+  "redundant_candidates": 22,
+  "regex_validations": 23,
+  "rejected_candidates": 38,
+  "repositories_discovered": 23,
+  "run_identity": "github:49003529835:1",
+  "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-09-18T07:43:24Z",
-  "valid_candidates": 5,
+  "updated": "2026-12-12T17:26:52Z",
+  "valid_candidates": 7,
   "version": 1
 }
