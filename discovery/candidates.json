@@ -19,7 +19,7 @@
         "trusted_provenance": []
       },
       "redundant": false,
-      "sha256": "b2aef43194a5721792dd7aebd47a897a33f02c46b448f4aa9e4266ade8f9b4e4",
+      "sha256": "efaa2f65317a6b89aefe75651937b105e36de3e62c4f66b0281a17c16a4b2f37",
       "url": "https://raw.githubusercontent.com/Decmoe47/my-animeko-sources/main/subscription.json"
     },
     {
@@ -155,6 +155,6 @@
       "url": "https://raw.githubusercontent.com/I-want-it-I-got-it/kazumi-animeko-sub/main/kazumi-animeko-sub.json"
     }
   ],
-  "updated": "2026-12-12T17:26:52Z",
+  "updated": "2026-12-13T16:45:16Z",
   "version": 1
 }
