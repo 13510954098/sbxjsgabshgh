@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 13:27:54 UTC",
- "source_base_commit": "9640c15ac2faa45480af6720e416f80792982fd1",
+ "updated": "2026-12-14 06:26:40 UTC",
+ "source_base_commit": "e24b5b79590525692016c00aec318dd7c19b6ee2",
  "output_sha256": "cfe9ba05009ec705c03c6702840c4e3e0d1443541f5ac407ff797a8ed3d4bb9a",
  "counts": {
   "all.json": 213,
@@ -231,7 +231,7 @@
   "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "6c80acdb4a04646037abe92b10289cb69af1566f",
   "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "6c80acdb4a04646037abe92b10289cb69af1566f",
   "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "6c80acdb4a04646037abe92b10289cb69af1566f",
-  "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "3f21188451681685862e6ec1dea1b19e9796c887",
+  "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "333fb8b2e0f341e9736e81bfd0e3f2f5c7fbaa38",
   "https://raw.githubusercontent.com/cxay666/ani-yuan/main/ani-yuan.json": "886f1180d7cb33328618143cf073977691d80246",
   "https://raw.githubusercontent.com/DragonheartLX/ani-subs/main/subs/css1.json": "e3e9e81b3c6617434fc647ab1bd22882483bcda3",
   "https://raw.githubusercontent.com/LuckyRabbitFeet/animeko-source/main/index.json": "8c2b52855965de127b792cb3976b25b2b5918763",
@@ -257,7 +257,7 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "a6e30c4b0ca980a40b71416ca54d7f674034e3da",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "623281678909029e5bf5c7ae6c1d45f70a6c7c07"
  },
- "source_snapshots_created": 1797168474,
+ "source_snapshots_created": 1797229600,
  "source_snapshot_methods": {
   "https://sub.creamycake.org/v1/css1.json": "not-github",
   "https://sub.creamycake.org/v1/bt1.json": "not-github",
