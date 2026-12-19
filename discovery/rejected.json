@@ -327,7 +327,7 @@
       "url": "https://gitee.com/gitee-stars/%5D(https://gitee.com/gitee-stars/"
     },
     {
-      "error": "html",
+      "error": "dns-timeout",
       "observed_by": [
         "github:wan0ge/extract-pure-links"
       ],
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "0bacee4408814277182ab31de21c3f316041f4645f1ea863f7e08f4a90be4f2c",
+      "sha256": "00414c3f1165520010f6dd0638ccb5a170b32a28fc29fb23bf863b4c7442509f",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "9ce280dc33124cc3725710746692327ef861ac392299224be0c8efc50a584103",
+      "sha256": "3fdac6641b2c3fb0eef0df9d0f3b4fc7599314f206a90eaec60415e45a475966",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "1227a35536f7e6392aa8657e638a2ed4ed787c22c677583007cb7bf7cba281aa",
+      "sha256": "3ecac6f145712953d901bf8f96b8e3c5ad097a827212b3f423fb4ebbc7585553",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "5db0a8246bb15e60940e38401768860beac2168b6fa9daa189b8a02e25eb1d4f",
+      "sha256": "8220096cb8866b18021297441c38386e965cd7d52ba0bb4fc212ea13798ebf23",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-18T08:54:44Z",
+  "updated": "2026-12-19T08:42:43Z",
   "version": 1
 }
