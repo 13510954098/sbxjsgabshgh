@@ -327,7 +327,7 @@
       "url": "https://gitee.com/gitee-stars/%5D(https://gitee.com/gitee-stars/"
     },
     {
-      "error": "dns-timeout",
+      "error": "html",
       "observed_by": [
         "github:wan0ge/extract-pure-links"
       ],
@@ -397,7 +397,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "f94f2c767772a866832b2f9ca482ad9debcd0b6ee87a3cf70308c7e915dcd12e",
+      "sha256": "a8452c35e63100302f165cd28f75854e73f99e73709b3817845e42f1ebc369b0",
       "url": "https://gitee.com/wan0ge/extract-pure-links"
     },
     {
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "00414c3f1165520010f6dd0638ccb5a170b32a28fc29fb23bf863b4c7442509f",
+      "sha256": "d5729fccaff0c422b28e03f8e1a3f890636b21cda8110544df2951c9462787b7",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "3fdac6641b2c3fb0eef0df9d0f3b4fc7599314f206a90eaec60415e45a475966",
+      "sha256": "e3f5dd96a786eac21441bca3776aae8e9b18aba586052aa9d7b1d44ee50bfb3f",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "3ecac6f145712953d901bf8f96b8e3c5ad097a827212b3f423fb4ebbc7585553",
+      "sha256": "e8cac044138410af41dbb2c798fca50026b58672ac30c8d45302eab70ae596b6",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "8220096cb8866b18021297441c38386e965cd7d52ba0bb4fc212ea13798ebf23",
+      "sha256": "475079020b0e36bb7d8e81477b84332854bb218bf5f7e51aa8c92f010a058291",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-19T08:42:43Z",
+  "updated": "2026-12-20T08:48:19Z",
   "version": 1
 }
