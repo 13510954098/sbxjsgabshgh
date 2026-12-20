@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:41:16Z",
-  "validUntil": "2027-01-02",
+  "generatedAt": "2026-12-20T09:46:55Z",
+  "validUntil": "2027-01-03",
   "evidence": {
-    "reportSha256": "d162ca54a44d24b448fcbcf37c00a06d0aa3e2b45892af107094deba2f9e35f3",
-    "reportGeneratedAt": "2026-12-19T09:41:03+00:00"
+    "reportSha256": "d174570c40b16cd6e18e4aa06dcffa5e9836f794ae9dffade3e0474c686188ab",
+    "reportGeneratedAt": "2026-12-20T09:46:38+00:00"
   },
   "overrides": [
     {
