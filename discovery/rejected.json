@@ -397,7 +397,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a8452c35e63100302f165cd28f75854e73f99e73709b3817845e42f1ebc369b0",
+      "sha256": "568bee92bb4fbc4648a30dd46a48a7ece68d2f51a10cdc32b893527359a172e9",
       "url": "https://gitee.com/wan0ge/extract-pure-links"
     },
     {
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "d5729fccaff0c422b28e03f8e1a3f890636b21cda8110544df2951c9462787b7",
+      "sha256": "a284c2928590a8e2713250a1b44c10f70ebbb7c808859cb7f948c835cf36f0d4",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "e3f5dd96a786eac21441bca3776aae8e9b18aba586052aa9d7b1d44ee50bfb3f",
+      "sha256": "5aad744de330e0898853df8d501664af8a41775894cb3fb5e33360d5235db46a",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "e8cac044138410af41dbb2c798fca50026b58672ac30c8d45302eab70ae596b6",
+      "sha256": "a64f3371fab57dc0d2fb7e21a4061bd0ce12eeaa18aacb6023211153ed1ee5eb",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "475079020b0e36bb7d8e81477b84332854bb218bf5f7e51aa8c92f010a058291",
+      "sha256": "a367bd8fb05993548ce685078df629f188d3e94da56369212fd9b83c60bf8b54",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-20T08:48:19Z",
+  "updated": "2026-12-21T09:48:13Z",
   "version": 1
 }
