@@ -233,7 +233,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "24ad65b1fcbf4d147c34f4ba1ebbe759fcee63cb815484fdbb9f051916ed3148",
+      "sha256": "f54fdd754715024024a6c52acbc973d1ec6afe147d77b45af33e701aab2af44b",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a284c2928590a8e2713250a1b44c10f70ebbb7c808859cb7f948c835cf36f0d4",
+      "sha256": "6bece4a5d135b7dc153c91e99e647c98a8266be7ff368b684c2e05e742fa3969",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "5aad744de330e0898853df8d501664af8a41775894cb3fb5e33360d5235db46a",
+      "sha256": "7095e107f82c2888a856f255dc3d8aba4a2fb6d64ba7e489b96163192369333a",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a64f3371fab57dc0d2fb7e21a4061bd0ce12eeaa18aacb6023211153ed1ee5eb",
+      "sha256": "8b6108246dfd9ccecb2b0e227f2d93ac690a33b0a01f329c593a48a9b596d3f3",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a367bd8fb05993548ce685078df629f188d3e94da56369212fd9b83c60bf8b54",
+      "sha256": "6b6e9c62e8769e0ffe7dfdfd8f76af89db9f4b3324a04082076ef71ce7eeb7ee",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -528,7 +528,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "24ad65b1fcbf4d147c34f4ba1ebbe759fcee63cb815484fdbb9f051916ed3148",
+      "sha256": "f54fdd754715024024a6c52acbc973d1ec6afe147d77b45af33e701aab2af44b",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -547,7 +547,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "0e0378f066aa4c282c9bfa2606f47d76b15476d002b6e7185b329a484ca3190d",
+      "sha256": "03681fe375b285d9ed7b02e56fb8c7d98ea03b909594c65dd130b8225610565b",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-21T09:48:13Z",
+  "updated": "2026-12-22T09:39:16Z",
   "version": 1
 }
