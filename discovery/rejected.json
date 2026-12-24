@@ -3,6 +3,42 @@
     {
       "error": "html",
       "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://animeko.org/"
+    },
+    {
+      "error": "html",
+      "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://animeko.org/downloads/"
+    },
+    {
+      "error": "html",
+      "observed_by": [
         "github:maxchang3/ani-altstore-source"
       ],
       "ok": false,
@@ -36,6 +72,24 @@
       },
       "sha256": "11a081ac34d22d089f84fbe9f33044cbb127983e61d9a0533681a503e2df32b0",
       "url": "https://biomejs.dev/schemas/2.3.11/schema.json"
+    },
+    {
+      "error": "http-429",
+      "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://deepwiki.com/open-ani/animeko"
     },
     {
       "error": "too-large-header",
@@ -233,7 +287,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "f54fdd754715024024a6c52acbc973d1ec6afe147d77b45af33e701aab2af44b",
+      "sha256": "b497611729b074ea7a11b667757df03105a27ab8fbd16a9428c14ba3c852baf5",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -434,7 +488,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "09bdc29ed0b0b9e7eb5448c68e4c8624de373a7812942036c4c404efff24e2d1",
+      "sha256": "77f5d3a598ca02cfbb26e4f5705d753c41a83b9dfdbd47902a77bdc43ad34b3f",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +507,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "e9410eb92d3e01884d398f9343c1f68c525263051c9bd8ee08d3afed557a83af",
+      "sha256": "4461398268710353ccde943fe734a096f505c9a49087133d0f11f69a5fb1d045",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +526,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "d6852a549321399205a25df77b553395c9540baa232a8206b058a35d3e28ff2b",
+      "sha256": "1ded7dbe8e5d12877a50ab92c9e38d579ad6a3bafa6a186511a37357b4f97c19",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +545,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "8b685836a865e5e7cd3ab542fc27bf34702d7941cac1ef4c646dabab141f837a",
+      "sha256": "16c24336e7ee9650f6c8d9fcd2f5c202a5bd914aa2fb709736ccb38af37071e0",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -528,7 +582,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "f54fdd754715024024a6c52acbc973d1ec6afe147d77b45af33e701aab2af44b",
+      "sha256": "b497611729b074ea7a11b667757df03105a27ab8fbd16a9428c14ba3c852baf5",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -547,7 +601,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "03681fe375b285d9ed7b02e56fb8c7d98ea03b909594c65dd130b8225610565b",
+      "sha256": "9de3d5dfbe4fc78d0b53ffdb4149b6e5cb21ddb8d538b06c3f93d29cb2e0537b",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     },
     {
@@ -566,7 +620,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "8622187666ed89b0887d6ffbf9c323ac08518d5624a1c5d38bb99339433e814c",
+      "sha256": "eb5019fd485bdb628a04509663423b0f1149caeac129045ee9309abc277b466e",
       "url": "https://raw.githubusercontent.com/maxchang3/ani-altstore-source/main/generated/apps-beta.json"
     },
     {
@@ -667,6 +721,25 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "2e60e1dacabac14b1bfee2893a2efe941eb34b0885dd9e080bc496eea099131c",
+      "url": "https://socialify.git.ci/open-ani/animeko/image?description=1&descriptionEditable=%E9%9B%86%E6%89%BE%E7%95%AA%E3%80%81%E8%BF%BD%E7%95%AA%E3%80%81%E7%9C%8B%E7%95%AA%E7%9A%84%E4%B8%80%E7%AB%99%E5%BC%8F%E5%BC%B9%E5%B9%95%E8%BF%BD%E7%95%AA%E5%B9%B3%E5%8F%B0&font=Jost&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fopen-ani%2Fanimeko%2Frefs%2Fheads%2Fmain%2F.github%2Fassets%2Flogo.png&name=1&owner=1&pattern=Plus&theme=Light"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:jijijitian/altstore-source"
       ],
       "ok": false,
@@ -703,6 +776,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-23T09:13:24Z",
+  "updated": "2026-12-24T09:31:17Z",
   "version": 1
 }
