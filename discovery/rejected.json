@@ -3,42 +3,6 @@
     {
       "error": "html",
       "observed_by": [
-        "github:open-ani/animeko"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "url": "https://animeko.org/"
-    },
-    {
-      "error": "html",
-      "observed_by": [
-        "github:open-ani/animeko"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "url": "https://animeko.org/downloads/"
-    },
-    {
-      "error": "html",
-      "observed_by": [
         "github:maxchang3/ani-altstore-source"
       ],
       "ok": false,
@@ -72,24 +36,6 @@
       },
       "sha256": "11a081ac34d22d089f84fbe9f33044cbb127983e61d9a0533681a503e2df32b0",
       "url": "https://biomejs.dev/schemas/2.3.11/schema.json"
-    },
-    {
-      "error": "http-429",
-      "observed_by": [
-        "github:open-ani/animeko"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "url": "https://deepwiki.com/open-ani/animeko"
     },
     {
       "error": "too-large-header",
@@ -488,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "77f5d3a598ca02cfbb26e4f5705d753c41a83b9dfdbd47902a77bdc43ad34b3f",
+      "sha256": "69b6cb2362a04e69c3541cc8400f21d052bd405a1a756813d3a43dad776049f2",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -507,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "4461398268710353ccde943fe734a096f505c9a49087133d0f11f69a5fb1d045",
+      "sha256": "df4ea3395bbc67c4798048c60624885f25bed335516ee4246dfc39d08a063b80",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -526,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "1ded7dbe8e5d12877a50ab92c9e38d579ad6a3bafa6a186511a37357b4f97c19",
+      "sha256": "99ee0f1425ddc02a278a4ad782f8f4b4effdc0885431c24fba13ce97734b0d15",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -545,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "16c24336e7ee9650f6c8d9fcd2f5c202a5bd914aa2fb709736ccb38af37071e0",
+      "sha256": "77f55749a74dd3c6f21bf738423b8eedd3dea81733b8b3035b8604fa84f3ce9b",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -721,25 +667,6 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
-        "github:open-ani/animeko"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "sha256": "2e60e1dacabac14b1bfee2893a2efe941eb34b0885dd9e080bc496eea099131c",
-      "url": "https://socialify.git.ci/open-ani/animeko/image?description=1&descriptionEditable=%E9%9B%86%E6%89%BE%E7%95%AA%E3%80%81%E8%BF%BD%E7%95%AA%E3%80%81%E7%9C%8B%E7%95%AA%E7%9A%84%E4%B8%80%E7%AB%99%E5%BC%8F%E5%BC%B9%E5%B9%95%E8%BF%BD%E7%95%AA%E5%B9%B3%E5%8F%B0&font=Jost&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fopen-ani%2Fanimeko%2Frefs%2Fheads%2Fmain%2F.github%2Fassets%2Flogo.png&name=1&owner=1&pattern=Plus&theme=Light"
-    },
-    {
-      "error": "invalid-animeko-source",
-      "observed_by": [
         "github:jijijitian/altstore-source"
       ],
       "ok": false,
@@ -776,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-24T09:31:17Z",
+  "updated": "2026-12-25T09:36:32Z",
   "version": 1
 }

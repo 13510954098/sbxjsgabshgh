@@ -1,12 +1,12 @@
 {
-  "applied_at": "2026-12-24T09:31:27Z",
+  "applied_at": "2026-12-25T09:36:44Z",
   "direct_seeds": 0,
   "mode": "offline-artifact-sanitization",
   "network_used": false,
-  "observations": 71,
-  "observed_date": "2026-12-24",
+  "observations": 68,
+  "observed_date": "2026-12-25",
   "promoted": [],
-  "run_identity": "github:51555741633:1",
+  "run_identity": "github:51763702510:1",
   "snapshot_complete": false,
   "trusted_programs": 0,
   "version": 1
