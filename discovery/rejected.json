@@ -291,7 +291,7 @@
       "url": "https://ghproxy.link/raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json"
     },
     {
-      "error": "http-404",
+      "error": "dns-timeout",
       "observed_by": [
         "github:wan0ge/extract-pure-links"
       ],
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "69b6cb2362a04e69c3541cc8400f21d052bd405a1a756813d3a43dad776049f2",
+      "sha256": "457ee612936dc1a333b42cfbc0564b30127982c84f2037a153af8d0bb01c7b3c",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "df4ea3395bbc67c4798048c60624885f25bed335516ee4246dfc39d08a063b80",
+      "sha256": "7d3f97442128a61290ebddbb3dbfd370a149a30d1639ab5d20dcded7855c9d06",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "99ee0f1425ddc02a278a4ad782f8f4b4effdc0885431c24fba13ce97734b0d15",
+      "sha256": "f677ca7d4b3c7e3a5889111878ba55b66ca85c4cfbed364c87ef78cb76cdeb34",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "77f55749a74dd3c6f21bf738423b8eedd3dea81733b8b3035b8604fa84f3ce9b",
+      "sha256": "c3a4bcc8ac0650d290cf4ed8a50c25912466980213bbb58228f062ce98a38451",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -648,6 +648,25 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "a6281742b772fb027182066c2cc767080144f3ecd993e55329f1e8baedda4e2b",
+      "url": "https://raw.githubusercontent.com/sunsx9316/DanDanPlay_Experience/c6165b2d7801b76a47e134a3890dfbb668c4394c/Mac/AniXPlayerTests/Fixtures/Animeko/rules.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:wan0ge/extract-pure-links"
       ],
       "ok": false,
@@ -703,6 +722,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-25T09:36:32Z",
+  "updated": "2026-12-26T09:10:17Z",
   "version": 1
 }
