@@ -1,6 +1,116 @@
 {
   "redundant": [
     {
+      "items": 4,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 4,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "4ddb6b8900ab062747b0115dc9aa082ebcf3b3b88a2f6ba1fc31e70d812477c6",
+      "url": "https://gitee.com/wan0ge/extract-pure-links/raw/Ani_Pages/H.json"
+    },
+    {
+      "items": 3,
+      "new_items": 0,
+      "observed_by": [
+        "github:lgd0221/ani_sources"
+      ],
+      "ok": true,
+      "overlap_items": 3,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "91a1dd3e4b1ac411dfd225f58f5fb0f7e08d74e3323d1bf21439b115a5ec6f96",
+      "url": "https://lgd0221.github.io/ani_sources/sources1.json"
+    },
+    {
+      "items": 21,
+      "new_items": 0,
+      "observed_by": [
+        "github:59hkfcr5bc-sudo/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 21,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-25",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "31dbe4bba5c737aff8a9c3613261f270ee96094d980649f0d965bdf12e2a58f3",
+      "url": "https://raw.githubusercontent.com/59hkfcr5bc-sudo/animeko-source/main/sources.json"
+    },
+    {
+      "items": 23,
+      "new_items": 0,
+      "observed_by": [
+        "github:saber-yz/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 23,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "cdc042e9ea6aa084cc2c9982ff96dd16dc21d678b2c115583cb366fb7717e798",
+      "url": "https://raw.githubusercontent.com/761218728/Animeko-Source/main/Animeko-SourceWeb.json"
+    },
+    {
+      "items": 13,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 13,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "c452ffb88b98d80df5c148d532d5f8693fd95a4ceb53934b0d703e4228d9f27f",
+      "url": "https://raw.githubusercontent.com/999-lang/auvfun-js/15df985bf5870ae5dd409e8ba7db5c73325f6c58/ani.json"
+    },
+    {
       "items": 1,
       "new_items": 0,
       "observed_by": [
@@ -177,16 +287,346 @@
       "url": "https://raw.githubusercontent.com/DragonheartLX/Animeko-Subs/main/Web/yishijie.json"
     },
     {
+      "items": 4,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 4,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "4ddb6b8900ab062747b0115dc9aa082ebcf3b3b88a2f6ba1fc31e70d812477c6",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/2498d686e7668f00850d2f5cd71e63345f9f6090/source/bt/H.json"
+    },
+    {
+      "items": 3,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 3,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "2c1fee4dbd251987107148cb2d1660962fe14639ecba03ba88d3849edefda0fc",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/2498d686e7668f00850d2f5cd71e63345f9f6090/source/bt/anibt.json"
+    },
+    {
+      "items": 4,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 4,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "4ddb6b8900ab062747b0115dc9aa082ebcf3b3b88a2f6ba1fc31e70d812477c6",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/2498d686e7668f00850d2f5cd71e63345f9f6090/source/online/H.json"
+    },
+    {
+      "items": 15,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 15,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "10b8a380d370347cd0704636c36015d8816f6d9adb2a5d53eb177cc2af1fde3b",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/2498d686e7668f00850d2f5cd71e63345f9f6090/source/online/css.json"
+    },
+    {
+      "items": 4,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 4,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "4ddb6b8900ab062747b0115dc9aa082ebcf3b3b88a2f6ba1fc31e70d812477c6",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/bt/H.json"
+    },
+    {
+      "items": 3,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 3,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "2c1fee4dbd251987107148cb2d1660962fe14639ecba03ba88d3849edefda0fc",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/bt/anibt.json"
+    },
+    {
+      "items": 6,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 6,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "efe11b332e6f8370b11c2f742bd8799c04d37a3389ac17eae4e2732527089afe",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/bt/animeko-prime-bt.json"
+    },
+    {
+      "items": 4,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 4,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "4ddb6b8900ab062747b0115dc9aa082ebcf3b3b88a2f6ba1fc31e70d812477c6",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/online/H.json"
+    },
+    {
+      "items": 39,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 39,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "aa7d0b4fbda9e5ff61c02f6de4599be2bbf8bf16c3f15d9c8eda2209939196bb",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/online/ani-yuan.json"
+    },
+    {
+      "items": 13,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 13,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "019e2cccdafd5cca7ca1521a97fd27d3b9c548e303d9b88f0e73bddda421fe1a",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/online/animeko-prime.json"
+    },
+    {
+      "items": 15,
+      "new_items": 0,
+      "observed_by": [
+        "github:majosissi/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 15,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-11",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "10b8a380d370347cd0704636c36015d8816f6d9adb2a5d53eb177cc2af1fde3b",
+      "url": "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/source/online/css.json"
+    },
+    {
       "items": 1,
       "new_items": 0,
       "observed_by": [
-        "github:sakuragauthier/sakuragauthier.io"
+        "github:crazybunqnq/animeko-sources"
       ],
       "ok": true,
       "overlap_items": 1,
       "probation": {
         "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "10882e8371451008b5971519cd8b2cf80ce1a2446be029fa1f1d9e8ad902a229",
+      "url": "https://raw.githubusercontent.com/NieR4ever/NieR4ever.github.io/ee15fa706968adb36dfd59d4a7102ec074af65ef/sub.json"
+    },
+    {
+      "items": 15,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 15,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "10b8a380d370347cd0704636c36015d8816f6d9adb2a5d53eb177cc2af1fde3b",
+      "url": "https://raw.githubusercontent.com/NieR4ever/ani-sub/51636f977a6e6a8f24c7a2fe11dfee15fddb985f/css.json"
+    },
+    {
+      "items": 1,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 1,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "b8dc8164397c456a5ff3292064a38d4cbb09af8b31abc9631195362cb996189d",
+      "url": "https://raw.githubusercontent.com/SAKURA862/AnimekoDataSource/66a9a120a41179286360d4d78293528ca9b125ff/my_bt.json"
+    },
+    {
+      "items": 7,
+      "new_items": 0,
+      "observed_by": [
+        "github:sxp-simon/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 7,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-11-01",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "7f15db003e4808d8cb6997ee378a477ebf38223eef81a64e330bbc06628ceea8",
+      "url": "https://raw.githubusercontent.com/SXP-Simon/animeko-sources/main/helian.json"
+    },
+    {
+      "items": 1,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 1,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
         "ready": false,
         "redundant": true,
         "stable_successes": 0,
@@ -196,29 +636,7 @@
       },
       "redundant": true,
       "sha256": "c9b6d2ede71488e7613316c957257dd6584f9e9ddc17884d0cff2e92e44bc1d7",
-      "url": "https://raw.githubusercontent.com/SakuraGauthier/SakuraGauthier.io/main/bt.json"
-    },
-    {
-      "items": 1,
-      "new_items": 0,
-      "observed_by": [
-        "github:sakuragauthier/sakuragauthier.io"
-      ],
-      "ok": true,
-      "overlap_items": 1,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-08-24",
-        "ready": false,
-        "redundant": true,
-        "stable_successes": 0,
-        "successful_runs": 1,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "redundant": true,
-      "sha256": "2591b9bc1cd33ef21ded9504e524b43c5cd09d3187232853a7bee8f7363148ef",
-      "url": "https://raw.githubusercontent.com/SakuraGauthier/SakuraGauthier.io/main/test123.json"
+      "url": "https://raw.githubusercontent.com/SakuraGauthier/SakuraGauthier.io/97360d2cc502a17ad12ece9d7a5ced72369bbad7/bt.json"
     },
     {
       "items": 2,
@@ -230,7 +648,7 @@
       "overlap_items": 2,
       "probation": {
         "consecutive_successes": 0,
-        "first_seen": "2026-09-18",
+        "first_seen": "2026-10-27",
         "ready": false,
         "redundant": true,
         "stable_successes": 0,
@@ -240,7 +658,29 @@
       },
       "redundant": true,
       "sha256": "b6d17b1922cb2096d6afb197be57f11aa7c31c212dd84cff2b535bb8eadf1523",
-      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/73d48551ff636ac11dab55e51906627b9c8a0ba3/backend/src/services/anisubs/default-bt1.json"
+      "url": "https://raw.githubusercontent.com/XYL333FYQ/TongMu/a184ff7a2bc2fc205a0a6e09b498c5db1e176f84/backend/src/services/anisubs/default-bt1.json"
+    },
+    {
+      "items": 2,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 2,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-25",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "b6d17b1922cb2096d6afb197be57f11aa7c31c212dd84cff2b535bb8eadf1523",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/6ee0d654b99171ac5ebdf9004faab6315e8779df/backend-go/internal/anisubs/data/default-bt1.json"
     },
     {
       "items": 19,
@@ -252,7 +692,7 @@
       "overlap_items": 19,
       "probation": {
         "consecutive_successes": 0,
-        "first_seen": "2026-09-18",
+        "first_seen": "2026-12-25",
         "ready": false,
         "redundant": true,
         "stable_successes": 0,
@@ -262,9 +702,119 @@
       },
       "redundant": true,
       "sha256": "515e6fba3e1cc7ebb2c588c5284ed2364208012d299fe399ecc78aabc39d5c54",
-      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/73d48551ff636ac11dab55e51906627b9c8a0ba3/backend/src/services/anisubs/default-css1.json"
+      "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/6ee0d654b99171ac5ebdf9004faab6315e8779df/backend-go/internal/anisubs/data/default-css1.json"
+    },
+    {
+      "items": 2,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 2,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "f4d49f245baad68f9a17e5e0c3bae67a21d48b7765c4c7fee28fef8d5f79664f",
+      "url": "https://raw.githubusercontent.com/ashurajo/Animeko/beb74207a560821e8cb9603481ee1e42ac6457fd/bt1.json"
+    },
+    {
+      "items": 2,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 2,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "61f4d128d236a1d06a396bc760621db0f1aab031fded0294d962e80db22560ff",
+      "url": "https://raw.githubusercontent.com/cxay666/ani-yuan/886f1180d7cb33328618143cf073977691d80246/%E6%B5%8B%E8%AF%95.json"
+    },
+    {
+      "items": 2,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 2,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "c65b7808f93c090d0e81d96937f7d48141d2923be8e75cc6b3d62ce136873abb",
+      "url": "https://raw.githubusercontent.com/luckylca/BiliEnhance/69a73507f6d6fb466af303fa9a79dccf146679b7/app/src/main/assets/animeko-default-sources/bt1.json"
+    },
+    {
+      "items": 23,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 23,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "cdc042e9ea6aa084cc2c9982ff96dd16dc21d678b2c115583cb366fb7717e798",
+      "url": "https://raw.githubusercontent.com/saber-yz/Animeko-Source/f7ed7852839985bd0b09f8bfac927f97cef647cb/Animeko-SourceWeb.json"
+    },
+    {
+      "items": 11,
+      "new_items": 0,
+      "observed_by": [
+        "github:crazybunqnq/animeko-sources"
+      ],
+      "ok": true,
+      "overlap_items": 11,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-26",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "d6e0171507d3559d1ea79be3a3b4d516a614e214077c8ea33f37c982b85776fd",
+      "url": "https://raw.githubusercontent.com/saber-yz/Animeko-Source/f7ed7852839985bd0b09f8bfac927f97cef647cb/ceshi.json"
     }
   ],
-  "updated": "2026-09-18T07:43:24Z",
+  "updated": "2026-12-26T09:10:17Z",
   "version": 1
 }
