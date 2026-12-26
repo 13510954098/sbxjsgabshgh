@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 06:09:49 UTC",
- "source_base_commit": "6b06ffbf00d3b5144c6e59822d3e578d288381de",
+ "updated": "2026-12-26 05:52:44 UTC",
+ "source_base_commit": "d7ba9248bf942080596f23872f5e7fe90d936764",
  "output_sha256": "342ff36196469d035dad9fc2c02885aa9d392a1fc64c45d2010028ab1046e52a",
  "counts": {
   "all.json": 213,
@@ -228,10 +228,10 @@
   ]
  },
  "source_snapshots": {
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "f445cc48818cdbc74d98154d4e34090ce09333d2",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "f445cc48818cdbc74d98154d4e34090ce09333d2",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "f445cc48818cdbc74d98154d4e34090ce09333d2",
-  "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "b745d93b204800213fbf306da3e3f4771707444b",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "2498d686e7668f00850d2f5cd71e63345f9f6090",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "2498d686e7668f00850d2f5cd71e63345f9f6090",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "2498d686e7668f00850d2f5cd71e63345f9f6090",
+  "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "b0763e4a23fca0f80847058dc0c9a9e9e439d699",
   "https://raw.githubusercontent.com/cxay666/ani-yuan/main/ani-yuan.json": "886f1180d7cb33328618143cf073977691d80246",
   "https://raw.githubusercontent.com/DragonheartLX/ani-subs/main/subs/css1.json": "e3e9e81b3c6617434fc647ab1bd22882483bcda3",
   "https://raw.githubusercontent.com/LuckyRabbitFeet/animeko-source/main/index.json": "8c2b52855965de127b792cb3976b25b2b5918763",
@@ -257,7 +257,7 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "a6e30c4b0ca980a40b71416ca54d7f674034e3da",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "623281678909029e5bf5c7ae6c1d45f70a6c7c07"
  },
- "source_snapshots_created": 1798178989,
+ "source_snapshots_created": 1798264364,
  "source_snapshot_methods": {
   "https://sub.creamycake.org/v1/css1.json": "not-github",
   "https://sub.creamycake.org/v1/bt1.json": "not-github",
