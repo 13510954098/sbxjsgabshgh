@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "c10fa8e3eecc1195c5a8bdaaca46bb8333c515d3a6398d0aecfb6625ae3188f3",
+      "sha256": "d2d26e3b06ec8324e2dc87667e1d21665026e878ec48d62ff39c4b0228a0aaba",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "7c759dc2fb958608323fb7851080a0d2c2a2521862d8362deb7c385578c9cce2",
+      "sha256": "335b15da32709b476c8a6de638dace5617fdcf1702ca2e8d2a0eb45aa7bc66a3",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "0bfb8f493c329a51ebd5021ec3468ee7b1c001832601e021d89573eaacccc51b",
+      "sha256": "ad3cd7b3c8d4ab9eb6be0431c4795a2c6409261442a7f9f0c7130a873dae6bf8",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "6e2943472444e87b9a5964d89d2e964f8b870e0f223da4294a92ecfb7c4d3edc",
+      "sha256": "e2399953b3bd92cd5a9983dc74324ad32b906bfa335cf6d3f13658523643c782",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-27T09:32:26Z",
+  "updated": "2026-12-28T10:28:54Z",
   "version": 1
 }

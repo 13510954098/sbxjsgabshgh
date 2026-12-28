@@ -2,11 +2,11 @@
   "analysis_mode": "static-only",
   "candidates_checked": 68,
   "candidates_extracted": 111,
-  "duration_s": 132.78,
+  "duration_s": 132.27,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 1488496,
-    "platform_static_analysis": 3436549
+    "candidate_network": 1489066,
+    "platform_static_analysis": 3436342
   },
   "programs_identified": 41,
   "promoted": [],
@@ -48,6 +48,10 @@
       "provider": "codeberg"
     },
     {
+      "error": "error-ba723e9f862a8004",
+      "provider": "gitee"
+    },
+    {
       "error": "error-b21f78e614237667",
       "provider": "brave-web"
     },
@@ -61,11 +65,11 @@
   "regex_validations": 24,
   "rejected_candidates": 38,
   "repositories_discovered": 24,
-  "run_identity": "github:52088315961:1",
+  "run_identity": "github:52275625365:1",
   "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-12-27T09:32:26Z",
+  "updated": "2026-12-28T10:28:54Z",
   "valid_candidates": 7,
   "version": 1
 }
