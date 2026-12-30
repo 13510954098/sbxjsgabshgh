@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:45:07Z",
-  "validUntil": "2027-01-12",
+  "generatedAt": "2026-12-30T11:20:02Z",
+  "validUntil": "2027-01-13",
   "evidence": {
-    "reportSha256": "e930da2940c190873fe616e58239129661e186d747ed9a40e07b521556e1be5c",
-    "reportGeneratedAt": "2026-12-29T11:44:54+00:00"
+    "reportSha256": "385217f934a1b785c22adeb18ad39d50e8582d9dabd4bacb247ec21b5b29b603",
+    "reportGeneratedAt": "2026-12-30T11:19:51+00:00"
   },
   "overrides": [
     {
@@ -43,8 +43,8 @@
       "officialTier": null,
       "tier": 4,
       "direction": "demote",
-      "evidenceCount": 4,
-      "medianScore": 55.0,
+      "evidenceCount": 5,
+      "medianScore": 55,
       "transportSuccessRate": 0.0
     },
     {
