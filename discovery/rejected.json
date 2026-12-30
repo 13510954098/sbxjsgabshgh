@@ -53,42 +53,6 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v5.5.2/ani-5.5.2.ipa"
-    },
-    {
-      "error": "too-large-header",
-      "observed_by": [
-        "github:jijijitian/altstore-source"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-11-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v5.6.0/ani-5.6.0.ipa"
-    },
-    {
-      "error": "too-large-header",
-      "observed_by": [
-        "github:jijijitian/altstore-source"
-      ],
-      "ok": false,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-11-24",
-        "ready": false,
-        "redundant": false,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
       "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v5.7.0/ani-5.7.0.ipa"
     },
     {
@@ -218,6 +182,42 @@
       "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa"
     },
     {
+      "error": "too-large-header",
+      "observed_by": [
+        "github:jijijitian/altstore-source"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-30",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa"
+    },
+    {
+      "error": "too-large-header",
+      "observed_by": [
+        "github:jijijitian/altstore-source"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-12-30",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa"
+    },
+    {
       "error": "invalid-animeko-source",
       "observed_by": [
         "github:jijijitian/altstore-source"
@@ -233,7 +233,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "aa22c27ae02ff3966b1268f139bb96da6f7256ab5902325c358d6b06f1383363",
+      "sha256": "2984973a6590c57807a414a72d1d03c0e5a781b00f9042070367829a4c41d0fa",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -309,7 +309,7 @@
       "url": "https://gitee.com/explore%5D(https://gitee.com/explore"
     },
     {
-      "error": "dns-timeout",
+      "error": "http-404",
       "observed_by": [
         "github:wan0ge/extract-pure-links"
       ],
@@ -434,7 +434,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "74e477f2662b3411176a03340b95badb21b37447cae89b835b254c7d299997d3",
+      "sha256": "11a5d6557ebf4790ffc1f655993b62dba5698260ed848384357e850de622feaf",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +453,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "131d2a3f57b29d818a240faadf58be4085afbf684c6462ab6597b46b9f36e999",
+      "sha256": "cf4360d1f8dcb93058fa5bb2952639203e96d6de9125ddaf1377fd9ee71c9dc4",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +472,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "075c072a0bb8142775de0f5444550a8eaf2e0ceb7a1c85da032c5a29640a8c87",
+      "sha256": "d1e3e7fe8b02a374514cd30f7bc716b289a0ba29ec4f986445f637fd4a408df4",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,7 +491,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "1c5b8aed9bf32d72c10bd68bb4c98df9edca13c60a4bf62d13dc96548f9e8fdb",
+      "sha256": "376b8f9f27f3554114f7bce2f1a4cda721098e01ee2bc7a11b9e36ff35ecb00e",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
     },
     {
@@ -528,7 +528,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "aa22c27ae02ff3966b1268f139bb96da6f7256ab5902325c358d6b06f1383363",
+      "sha256": "2984973a6590c57807a414a72d1d03c0e5a781b00f9042070367829a4c41d0fa",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -547,7 +547,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "e02eec75ecc018a50e47a3e8baec43b43c138c072f56d4f63cbd8581997363a9",
+      "sha256": "61ec46de520ae07f5d6056f93ff5d373b13f8aeb93b123036db9f4c5114fbc14",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     },
     {
@@ -623,7 +623,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "1d35eb87def15e731635b970890f4e3a0c82df23d125a335785eb437c4fd3e1f",
+      "sha256": "a10b09977b0eb5b47689910d33ff6693b5a2147243ffc7f1d3fd66e2c13ebb8a",
       "url": "https://raw.githubusercontent.com/maxchang3/ani-altstore-source/main/generated/apps.json"
     },
     {
@@ -703,6 +703,6 @@
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     }
   ],
-  "updated": "2026-12-29T10:07:56Z",
+  "updated": "2026-12-30T09:58:58Z",
   "version": 1
 }
