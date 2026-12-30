@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 06:32:48 UTC",
- "source_base_commit": "23a6e885fc29f706b24a0d0b3d0a0ba9cb8db52d",
+ "updated": "2026-12-30 06:25:31 UTC",
+ "source_base_commit": "b1d365d1295689af4f5f24ad226370c37dcf2a5b",
  "output_sha256": "342ff36196469d035dad9fc2c02885aa9d392a1fc64c45d2010028ab1046e52a",
  "counts": {
   "all.json": 213,
@@ -228,9 +228,9 @@
   ]
  },
  "source_snapshots": {
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "2fc8bffbf086d3e63b589a52fa73d21c82eeeca9",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "2fc8bffbf086d3e63b589a52fa73d21c82eeeca9",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "2fc8bffbf086d3e63b589a52fa73d21c82eeeca9",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "9476e28859de94e0aef30ac89e86fbd5c31b0d5a",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "9476e28859de94e0aef30ac89e86fbd5c31b0d5a",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "9476e28859de94e0aef30ac89e86fbd5c31b0d5a",
   "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "6bae300ed55139580793c4cffa2071aa961a62d8",
   "https://raw.githubusercontent.com/cxay666/ani-yuan/main/ani-yuan.json": "886f1180d7cb33328618143cf073977691d80246",
   "https://raw.githubusercontent.com/DragonheartLX/ani-subs/main/subs/css1.json": "e3e9e81b3c6617434fc647ab1bd22882483bcda3",
@@ -257,7 +257,7 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "a6e30c4b0ca980a40b71416ca54d7f674034e3da",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "623281678909029e5bf5c7ae6c1d45f70a6c7c07"
  },
- "source_snapshots_created": 1798439568,
+ "source_snapshots_created": 1798611931,
  "source_snapshot_methods": {
   "https://sub.creamycake.org/v1/css1.json": "not-github",
   "https://sub.creamycake.org/v1/bt1.json": "not-github",
@@ -301,5 +301,5 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "resolved-api",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "resolved-api"
  },
- "integrity_level": "tolerated"
+ "integrity_level": "strict"
 }
