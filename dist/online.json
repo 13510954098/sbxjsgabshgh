@@ -9821,55 +9821,6 @@
         "factoryId": "web-selector",
         "version": 2,
         "arguments": {
-          "name": "MX动漫",
-          "description": "ikun 线路，部分视频可能含插入广告。",
-          "iconUrl": "https://www.dcc3.com/favicon.ico",
-          "searchConfig": {
-            "searchUrl": "https://www.dcc3.com/search/?wd={keyword}",
-            "searchUseOnlyFirstWord": true,
-            "searchRemoveSpecial": true,
-            "rawBaseUrl": "https://www.dcc3.com",
-            "subjectFormatId": "a",
-            "selectorSubjectFormatA": {
-              "selectLists": "div.search ul li h3 a"
-            },
-            "channelFormatId": "index-grouped",
-            "selectorChannelFormatFlattened": {
-              "selectChannelNames": ".playlist .tabs a",
-              "matchChannelName": "^(?<ch>ikun)$",
-              "selectEpisodeLists": ".playlist .row ul",
-              "selectEpisodesFromList": "li a[href]",
-              "matchEpisodeSortFromName": "^(?:第\\s*)?(?<ep>\\d+(?:\\.\\d+)?)(?:\\s*[集话])?(?:\\s.*)?$"
-            },
-            "filterByEpisodeSort": true,
-            "filterBySubjectName": true,
-            "selectMedia": {
-              "distinguishSubjectName": true,
-              "distinguishChannelName": true
-            },
-            "matchVideo": {
-              "enableNestedUrl": false,
-              "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-              "matchVideoUrl": "(?i)(?:^|[?&]url=)(?<v>https?://[^?#\\s\"'<>]+?\\.(?:m3u8|mpd|mp4|m4v|mkv|webm|mov|flv|avi)(?:\\?[^#\\s\"'<>]*)?(?:#[^\\s\"'<>]*)?)(?=&|$)",
-              "cookies": "quality=1080",
-              "addHeadersToVideo": {
-                "referer": "",
-                "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
-              }
-            },
-            "defaultResolution": "720P"
-          },
-          "tier": 3
-        },
-        "id": "helian-mxdm",
-        "tags": [
-          "hls-ads"
-        ]
-      },
-      {
-        "factoryId": "web-selector",
-        "version": 2,
-        "arguments": {
           "name": "风车动漫2",
           "description": "",
           "iconUrl": "https://cdn.yinghuazy.xyz/webjs/stui_tpl/statics/img/favicon.ico",
@@ -10871,6 +10822,55 @@
             "番茄2线": 6
           }
         }
+      },
+      {
+        "factoryId": "web-selector",
+        "version": 2,
+        "arguments": {
+          "name": "MX动漫",
+          "description": "ikun 线路，部分视频可能含插入广告。",
+          "iconUrl": "https://www.dcc3.com/favicon.ico",
+          "searchConfig": {
+            "searchUrl": "https://www.dcc3.com/search/?wd={keyword}",
+            "searchUseOnlyFirstWord": true,
+            "searchRemoveSpecial": true,
+            "rawBaseUrl": "https://www.dcc3.com",
+            "subjectFormatId": "a",
+            "selectorSubjectFormatA": {
+              "selectLists": "div.search ul li h3 a"
+            },
+            "channelFormatId": "index-grouped",
+            "selectorChannelFormatFlattened": {
+              "selectChannelNames": ".playlist .tabs a",
+              "matchChannelName": "^(?<ch>ikun)$",
+              "selectEpisodeLists": ".playlist .row ul",
+              "selectEpisodesFromList": "li a[href]",
+              "matchEpisodeSortFromName": "^(?:第\\s*)?(?<ep>\\d+(?:\\.\\d+)?)(?:\\s*[集话])?(?:\\s.*)?$"
+            },
+            "filterByEpisodeSort": true,
+            "filterBySubjectName": true,
+            "selectMedia": {
+              "distinguishSubjectName": true,
+              "distinguishChannelName": true
+            },
+            "matchVideo": {
+              "enableNestedUrl": false,
+              "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
+              "matchVideoUrl": "(?i)(?:^|[?&]url=)(?<v>https?://[^?#\\s\"'<>]+?\\.(?:m3u8|mpd|mp4|m4v|mkv|webm|mov|flv|avi)(?:\\?[^#\\s\"'<>]*)?(?:#[^\\s\"'<>]*)?)(?=&|$)",
+              "cookies": "quality=1080",
+              "addHeadersToVideo": {
+                "referer": "",
+                "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
+              }
+            },
+            "defaultResolution": "720P"
+          },
+          "tier": 3
+        },
+        "id": "helian-mxdm",
+        "tags": [
+          "hls-ads"
+        ]
       },
       {
         "factoryId": "web-selector",

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 06:20:47 UTC",
- "source_base_commit": "3288f227dd627b593249f585f8191e9fef946038",
- "output_sha256": "342ff36196469d035dad9fc2c02885aa9d392a1fc64c45d2010028ab1046e52a",
+ "updated": "2026-12-31 16:25:00 UTC",
+ "source_base_commit": "dab81c79ee5694a90a82d8d683b14a8130c02e7b",
+ "output_sha256": "465f88a13c89bb1738d012422f375bdb0fa2a760f86d67efdcdbd4dfbf0aa96c",
  "counts": {
   "all.json": 213,
   "online.json": 195,
@@ -257,7 +257,7 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "a6e30c4b0ca980a40b71416ca54d7f674034e3da",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "623281678909029e5bf5c7ae6c1d45f70a6c7c07"
  },
- "source_snapshots_created": 1798698047,
+ "source_snapshots_created": 1798734300,
  "source_snapshot_methods": {
   "https://sub.creamycake.org/v1/css1.json": "not-github",
   "https://sub.creamycake.org/v1/bt1.json": "not-github",
