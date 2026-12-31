@@ -1,21 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:20:02Z",
-  "validUntil": "2027-01-13",
+  "generatedAt": "2026-12-31T11:40:51Z",
+  "validUntil": "2027-01-14",
   "evidence": {
-    "reportSha256": "385217f934a1b785c22adeb18ad39d50e8582d9dabd4bacb247ec21b5b29b603",
-    "reportGeneratedAt": "2026-12-30T11:19:51+00:00"
+    "reportSha256": "7692cdc68dd145a2db5d5435ea3e3447771a7d735e392b62f12c143a19cf61c9",
+    "reportGeneratedAt": "2026-12-31T11:40:34+00:00"
   },
   "overrides": [
+    {
+      "sourceId": "737adc03df09e63e6b1d8130",
+      "configFingerprint": "089419b6aca796f11de6e853dabe7cb6886d6f80f39e0405ff7858a9d070f3d9",
+      "officialTier": 3,
+      "tier": 4,
+      "direction": "demote",
+      "evidenceCount": 3,
+      "medianScore": 80,
+      "transportSuccessRate": 0.0
+    },
     {
       "sourceId": "77bc687f81d620addaf3cfda",
       "configFingerprint": "3e232c8efce60d86dbcc15b09d62055a490c40d83782dea73e6eac5ad3bd2736",
       "officialTier": 4,
       "tier": 3,
       "direction": "promote",
+      "evidenceCount": 4,
+      "medianScore": 95.0,
+      "transportSuccessRate": 0.75
+    },
+    {
+      "sourceId": "82a27ba0cd584a005261829d",
+      "configFingerprint": "c71990bb789ef92baf39a9a6d1d0bdf22b2fe47736d1e6f7cef355e6c7b22ce0",
+      "officialTier": 3,
+      "tier": 1,
+      "direction": "promote",
       "evidenceCount": 3,
       "medianScore": 95,
-      "transportSuccessRate": 0.667
+      "transportSuccessRate": 1.0
     },
     {
       "sourceId": "9294bb836551c1ba254d9ac5",
@@ -53,8 +73,8 @@
       "officialTier": 1,
       "tier": 0,
       "direction": "promote",
-      "evidenceCount": 3,
-      "medianScore": 100,
+      "evidenceCount": 4,
+      "medianScore": 100.0,
       "transportSuccessRate": 1.0
     }
   ]
