@@ -72,6 +72,156 @@
     {
       "categories": [
         "aggregator",
+        "converter",
+        "editor-or-service",
+        "generator",
+        "mirror-sync",
+        "validator",
+        "workflow-bot"
+      ],
+      "commit": "fad99835e8fe2e8676f2f3489e6d2db4c93d67d0",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "score": 4
+        },
+        {
+          "path": "client/src/api/media-source.ts",
+          "score": 5
+        },
+        {
+          "path": "client/src/api/playback.ts",
+          "score": 4
+        },
+        {
+          "path": "client/src/components/Room/SourceDrawer.vue",
+          "score": 3
+        },
+        {
+          "path": "client/src/components/Vod/VodPlayer.vue",
+          "score": 3
+        },
+        {
+          "path": "client/src/composables/useSourceSearch.ts",
+          "score": 4
+        },
+        {
+          "path": "client/src/utils/media-catalog-cache.ts",
+          "score": 3
+        },
+        {
+          "path": "client/src/views/user/User.vue",
+          "score": 4
+        },
+        {
+          "path": "docs/PROJECT_MEMORY.md",
+          "score": 13
+        },
+        {
+          "path": "docs/api-contract.md",
+          "score": 3
+        },
+        {
+          "path": "server/src/core/config/config.ts",
+          "score": 4
+        },
+        {
+          "path": "server/src/media-source/entities/media-source.entity.ts",
+          "score": 4
+        },
+        {
+          "path": "server/src/media-source/media-source.controller.ts",
+          "score": 3
+        },
+        {
+          "path": "server/src/media-source/media-source.module.ts",
+          "score": 3
+        },
+        {
+          "path": "server/src/media-source/media-source.service.spec.ts",
+          "score": 11
+        },
+        {
+          "path": "server/src/media-source/media-source.service.ts",
+          "score": 13
+        },
+        {
+          "path": "server/src/playback/playback.service.ts",
+          "score": 6
+        },
+        {
+          "path": "server/src/playback/source-search.service.spec.ts",
+          "score": 6
+        },
+        {
+          "path": "server/src/playback/source-search.service.ts",
+          "score": 9
+        },
+        {
+          "path": "server/src/playback/sources/index.ts",
+          "score": 4
+        },
+        {
+          "path": "server/src/playback/sources/json-api.engine.spec.ts",
+          "score": 6
+        },
+        {
+          "path": "server/src/playback/sources/json-api.engine.ts",
+          "score": 7
+        },
+        {
+          "path": "server/src/playback/sources/json-path.util.ts",
+          "score": 4
+        },
+        {
+          "path": "server/src/playback/sources/rss-source.engine.ts",
+          "score": 5
+        },
+        {
+          "path": "server/src/playback/sources/source-health.tracker.spec.ts",
+          "score": 5
+        },
+        {
+          "path": "server/src/playback/sources/source-health.tracker.ts",
+          "score": 3
+        },
+        {
+          "path": "server/src/playback/sources/source-helpers.ts",
+          "score": 4
+        },
+        {
+          "path": "server/src/playback/sources/source.types.ts",
+          "score": 8
+        },
+        {
+          "path": "server/src/playback/sources/web-selector.engine.spec.ts",
+          "score": 8
+        },
+        {
+          "path": "server/src/playback/sources/web-selector.engine.ts",
+          "score": 9
+        }
+      ],
+      "extracted_url_count": 4,
+      "files_scanned": 240,
+      "generated_source_files": [],
+      "platform": "github",
+      "repository": "Amenoe/anime-chat",
+      "score": 100,
+      "signals": [
+        "animeko",
+        "exportedmediasourcedatalist",
+        "factoryid",
+        "mediasources",
+        "searchconfig",
+        "web-selector"
+      ],
+      "url": "https://github.com/Amenoe/anime-chat"
+    },
+    {
+      "categories": [
+        "aggregator",
         "generator",
         "mirror-sync",
         "subscription"
@@ -902,6 +1052,156 @@
         "web-selector"
       ],
       "url": "https://github.com/Edicl-514/mikan_player"
+    },
+    {
+      "categories": [
+        "aggregator",
+        "converter",
+        "editor-or-service",
+        "generator",
+        "mirror-sync",
+        "validator",
+        "workflow-bot"
+      ],
+      "commit": "cfd34191e75f75c75e3d68ff3d724820e52d20d4",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": ".github/workflows/badge-commits.yml",
+          "score": 3
+        },
+        {
+          "path": ".github/workflows/build-release.yml",
+          "score": 3
+        },
+        {
+          "path": "PRIVACY.md",
+          "score": 3
+        },
+        {
+          "path": "README.md",
+          "score": 7
+        },
+        {
+          "path": "android/app-mobile/blindbox-web/vite.config.mjs",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/music/playback/OkHttpMedia3DataSource.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/detail/DetailOnlineSourcesSection.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/duanju/DiscoverDuanjuContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/home/styles/HeroRippleShaderSource.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/iptv/DiscoverIptvContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverCalendarContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverCollapsibleHeader.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverFlowContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverMatcher.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverPreviewDialog.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverSearchContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverSideTabRail.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverTrackingContent.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/library/DiscoverTraktChartsSection.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/novel/NovelDiscoverScreen.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/novel/NovelSourceEngine.kt",
+          "score": 3
+        },
+        {
+          "path": "android/app-mobile/src/main/kotlin/com/anibox/mobile/ui/novel/NovelSourceManagerDialog.kt",
+          "score": 3
+        },
+        {
+          "path": "android/core-network/src/main/kotlin/com/anibox/core/network/TvboxConfigParser.kt",
+          "score": 14
+        },
+        {
+          "path": "android/core-tvbox/src/main/kotlin/com/anibox/core/tvbox/AnimekoJsonApiRuntime.kt",
+          "score": 6
+        },
+        {
+          "path": "android/core-tvbox/src/main/kotlin/com/anibox/core/tvbox/AnimekoJsonPath.kt",
+          "score": 7
+        },
+        {
+          "path": "android/core-tvbox/src/main/kotlin/com/anibox/core/tvbox/AnimekoSelectorRuntime.kt",
+          "score": 8
+        },
+        {
+          "path": "fpk/webapp/src/components/settings/danmuEngine/SourceOrderEditor.tsx",
+          "score": 5
+        },
+        {
+          "path": "resource/wiki/update-check.json",
+          "score": 7
+        },
+        {
+          "path": "src-tauri/src/animeko_source.rs",
+          "score": 14
+        },
+        {
+          "path": "src-tauri/src/lib.rs",
+          "score": 5
+        }
+      ],
+      "extracted_url_count": 22,
+      "files_scanned": 240,
+      "generated_source_files": [],
+      "platform": "github",
+      "repository": "FNOSP/AniBox",
+      "score": 100,
+      "signals": [
+        "animeko",
+        "exportedmediasourcedatalist",
+        "factoryid",
+        "mediasources",
+        "searchconfig",
+        "web-selector"
+      ],
+      "url": "https://github.com/FNOSP/AniBox"
     },
     {
       "categories": [
@@ -2656,6 +2956,153 @@
     },
     {
       "categories": [
+        "aggregator",
+        "converter",
+        "editor-or-service",
+        "generator",
+        "mirror-sync",
+        "validator",
+        "workflow-bot"
+      ],
+      "commit": "675a07aa48ea5932a92efa2cf9e5ff0cd42c3c69",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": ".github/workflows/anilist.yml",
+          "score": 2
+        },
+        {
+          "path": ".github/workflows/platforms.yml",
+          "score": 2
+        },
+        {
+          "path": ".github/workflows/release.yml",
+          "score": 2
+        },
+        {
+          "path": ".github/workflows/ui.yml",
+          "score": 2
+        },
+        {
+          "path": ".github/workflows/update-bangumi-index.yml",
+          "score": 2
+        },
+        {
+          "path": ".github/workflows/windows.yml",
+          "score": 2
+        },
+        {
+          "path": "AGENTS.md",
+          "score": 2
+        },
+        {
+          "path": "CHANGELOG.md",
+          "score": 4
+        },
+        {
+          "path": "CHANGELOG.zh-CN.md",
+          "score": 4
+        },
+        {
+          "path": "README.md",
+          "score": 4
+        },
+        {
+          "path": "README.zh-CN.md",
+          "score": 4
+        },
+        {
+          "path": "analysis_options.yaml",
+          "score": 2
+        },
+        {
+          "path": "android/app/build.gradle.kts",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/AniListCredentials.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/CinemaAudioFocus.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/CinemaHost.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/ClipboardProbeHost.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/ContentShareLink.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/MainActivity.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/main/kotlin/io/shiori/nouveau/shiori/SceneImageHost.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/test/kotlin/io/shiori/nouveau/shiori/AniListShareLinkTest.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/test/kotlin/io/shiori/nouveau/shiori/BangumiShareLinkTest.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/test/kotlin/io/shiori/nouveau/shiori/CinemaAudioFocusTest.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/test/kotlin/io/shiori/nouveau/shiori/CinemaVolumeTest.kt",
+          "score": 2
+        },
+        {
+          "path": "android/app/src/test/kotlin/io/shiori/nouveau/shiori/SceneImageHostTest.kt",
+          "score": 2
+        },
+        {
+          "path": "android/build.gradle.kts",
+          "score": 2
+        },
+        {
+          "path": "android/settings.gradle.kts",
+          "score": 2
+        },
+        {
+          "path": "assets/licenses/ech_http/NOTICES.txt",
+          "score": 2
+        },
+        {
+          "path": "docs/bangumi.md",
+          "score": 7
+        },
+        {
+          "path": "docs/bangumi.zh-CN.md",
+          "score": 7
+        }
+      ],
+      "extracted_url_count": 2,
+      "files_scanned": 77,
+      "generated_source_files": [],
+      "platform": "github",
+      "repository": "SXP-Simon/shiori",
+      "score": 100,
+      "signals": [
+        "animeko",
+        "mediasources",
+        "web-selector"
+      ],
+      "url": "https://github.com/SXP-Simon/shiori"
+    },
+    {
+      "categories": [
         "editor-or-service",
         "generator",
         "mirror-sync",
@@ -3041,6 +3488,156 @@
         "web-selector"
       ],
       "url": "https://github.com/XYL333FYQ/TongMu"
+    },
+    {
+      "categories": [
+        "aggregator",
+        "converter",
+        "editor-or-service",
+        "generator",
+        "mirror-sync",
+        "validator",
+        "workflow-bot"
+      ],
+      "commit": "83176b7d15eb96fba10e990be1cb3581d3f60337",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+          "score": 1
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/config.yml",
+          "score": 1
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+          "score": 1
+        },
+        {
+          "path": ".github/PULL_REQUEST_TEMPLATE.md",
+          "score": 1
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "score": 1
+        },
+        {
+          "path": "AGENTS.md",
+          "score": 4
+        },
+        {
+          "path": "App/SharedResources/GoRuntime-LICENSE.txt",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-01.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-02.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-03.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-04.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-05.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-06.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-08.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-09.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "App/SharedResources/SharedAssets.xcassets/backdrop-10.imageset/Contents.json",
+          "score": 1
+        },
+        {
+          "path": "NOTICE.md",
+          "score": 3
+        },
+        {
+          "path": "README.en.md",
+          "score": 3
+        },
+        {
+          "path": "README.md",
+          "score": 3
+        },
+        {
+          "path": "Sources/OnlineRules/README.md",
+          "score": 12
+        },
+        {
+          "path": "docs/PROJECT_SPEC.md",
+          "score": 10
+        },
+        {
+          "path": "docs/SETUP.md",
+          "score": 3
+        },
+        {
+          "path": "docs/architecture/DECISIONS.md",
+          "score": 8
+        },
+        {
+          "path": "docs/archive/DECISIONS-001-229.md",
+          "score": 5
+        },
+        {
+          "path": "docs/archive/design/CALENDAR_REDESIGN.md",
+          "score": 3
+        },
+        {
+          "path": "docs/archive/design/CALENDAR_TIME_SOURCE.md",
+          "score": 3
+        },
+        {
+          "path": "docs/archive/design/TRACKING_REDESIGN.md",
+          "score": 3
+        },
+        {
+          "path": "docs/handoff/CURRENT_STATE.md",
+          "score": 4
+        },
+        {
+          "path": "scripts/build-source-catalog.py",
+          "score": 4
+        }
+      ],
+      "extracted_url_count": 8,
+      "files_scanned": 132,
+      "generated_source_files": [],
+      "platform": "github",
+      "repository": "Yaronluo/Doki",
+      "score": 100,
+      "signals": [
+        "animeko",
+        "exportedmediasourcedatalist",
+        "factoryid",
+        "mediasources",
+        "searchconfig",
+        "web-selector"
+      ],
+      "url": "https://github.com/Yaronluo/Doki"
     },
     {
       "categories": [
@@ -3435,6 +4032,6 @@
       "url": "https://github.com/zzq-zigong/animeko-source"
     }
   ],
-  "updated": "2026-12-31T09:55:15Z",
+  "updated": "2027-01-01T10:22:13Z",
   "version": 1
 }

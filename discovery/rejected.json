@@ -3,6 +3,42 @@
     {
       "error": "html",
       "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://animeko.org/"
+    },
+    {
+      "error": "html",
+      "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://animeko.org/downloads/"
+    },
+    {
+      "error": "html",
+      "observed_by": [
         "github:maxchang3/ani-altstore-source"
       ],
       "ok": false,
@@ -36,6 +72,43 @@
       },
       "sha256": "11a081ac34d22d089f84fbe9f33044cbb127983e61d9a0533681a503e2df32b0",
       "url": "https://biomejs.dev/schemas/2.3.11/schema.json"
+    },
+    {
+      "error": "http-429",
+      "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://deepwiki.com/open-ani/animeko"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "135817291dd3df54446433a1307de535b52e2090ef623df212e7f4ecacff6235",
+      "url": "https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel.json"
     },
     {
       "error": "too-large-header",
@@ -233,7 +306,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a6a1f2a8554e7662a3c2f1766c7b9d646e75d9236df16205b9c75f7610d600f1",
+      "sha256": "d4e25333ba0594990f30292afcb7e7310f4daf226d47dd2ae88a7579ce489dc6",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -289,6 +362,25 @@
         "trusted_provenance": []
       },
       "url": "https://ghproxy.link/raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "a58d2383fac98e07d52a351975bc7e5e52cf03ef41097d79268cfadc5db481a2",
+      "url": "https://gitee.com/api/v5/repos/zhannao/resource/contents/shareSiteConfig.json"
     },
     {
       "error": "http-404",
@@ -397,8 +489,64 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "568bee92bb4fbc4648a30dd46a48a7ece68d2f51a10cdc32b893527359a172e9",
+      "sha256": "a8452c35e63100302f165cd28f75854e73f99e73709b3817845e42f1ebc369b0",
       "url": "https://gitee.com/wan0ge/extract-pure-links"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "05da3da45910c8342d4935044c9af6298be0fbcee62af910b6aea2550fee44de",
+      "url": "https://legado.aoaostar.com/sources/4dc410d1.json"
+    },
+    {
+      "error": "too-large-header",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://legado.aoaostar.com/sources/b778fe6b.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "10537479695e9168c63ad3225463124c47bb3730525f6142d9c1ff4ad0139627",
+      "url": "https://legado.aoaostar.com/sources/e3e5d620.json"
     },
     {
       "error": "http-404",
@@ -421,6 +569,270 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:sxp-simon/shiori"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "1cf12262605fb903c83f5bd7a6ee6899a597feff6bfef3a906a7f03f15ecd969",
+      "url": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "682307f7abf464dac6b6d37ccc14df9468c70b30c34cba9259693e6136cd4ced",
+      "url": "https://raw.githubusercontent.com/Yaronluo/doki-sources/main/doki-sources.json"
+    },
+    {
+      "error": "http-404",
+      "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://raw.githubusercontent.com/Yaronluo/doki-sources/main/doki-sources.json%EF%BC%88%E5%A4%87%E9%80%89"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "c5b077e2e020df0cb6c572dea65a9b4003956ba43e1243e51e5585621944c872",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20260930211758831.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "a694b039de85f2281cb5074ed672f886632c80130b1bf18ebb779b6c8086077f",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003200643035.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "230b4c82474dcbad374a58de8e5d2fe92402834a583a5cc238e043ab70917064",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003200707122.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "448a4525233c2ac9cc96e08ad870cac271d1243566da14bde86c5a11d853672e",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003200715093.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "53748ba428c2f953ca041c4c09e43f930bd7a021baa292b55daedf9402815f7f",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003200919255.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "6516d54773aed6d49501ce281fb22ef08f38a88ad346d36374b4df24387acc9e",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003200942428.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "05417e35a5de6eca8cb3f4bf069c51e89afc56760d8937dea04c70730a831387",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003201053941.webp"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-04",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "8a888837bb98ee9a5f7fc20797a98811fd5926f27cd5488d06e0ba39a84a2c67",
+      "url": "https://raw.githubusercontent.com/Zero-wyc/Image/main/All/20261003201139524.webp"
+    },
+    {
+      "error": "too-large",
+      "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://raw.githubusercontent.com/bangumi-data/bangumi-data/master/dist/data.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "e9e3e6ab717113b9704b4ff1d2f8ab33c40aae161797b13cc590d11513c9e76f",
+      "url": "https://raw.githubusercontent.com/bangumi/Archive/master/aux/latest.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "94a2e19fdf3eaf1a6a930732ace3648f57aad5ba35a62932b9e8a7a6d55256d4",
+      "url": "https://raw.githubusercontent.com/bangumi/server-private/master/openapi.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:beckyeeky/animeko-loon"
       ],
       "ok": false,
@@ -434,7 +846,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "1dfcd9f94449c40733eca4f022b80d32ecd023a095482f8a219a482c924de86a",
+      "sha256": "92458d15c55eeb5dc42fd4c66e76e8122feed6bfca1027b65aa306607f133341",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-DIRECT.plugin"
     },
     {
@@ -453,7 +865,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "c7134498279a864f4a0bbf7dfb7fe03567c540644999cfcc777051732b664544",
+      "sha256": "29cc0befdca14a592042e9220b16f27e50b9af1809535453dd79ced59ff866f7",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-PROXY.plugin"
     },
     {
@@ -472,7 +884,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "3a17b9745a46e12bda3e736483041e93b84f19f5ed57e12ee764f7fdf430328c",
+      "sha256": "4fc2853903e8057d6018e220a8451295e727c69592ce9abce10cf5c980c9d85c",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko-REJECT.plugin"
     },
     {
@@ -491,8 +903,27 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "dd87baa790e9c478f311c26df21f9990e455aa1febc983a4b242038a0b206a1d",
+      "sha256": "80bb096b4b79db269adecb29271b833913888286eef7a5aa53b024cc1199a6ed",
       "url": "https://raw.githubusercontent.com/beckyeeky/animeko-loon/main/dist/Animeko.list"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:sxp-simon/shiori"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe",
+      "url": "https://raw.githubusercontent.com/ech-research/ech_http/07d18e1a5a154b8271cf6c502f864cb6536296de/src/cacert.pem"
     },
     {
       "error": "http-404",
@@ -515,6 +946,82 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "a3bc1da94be9a7837c87947ee489412c5b8fdb9dffba257a0d25a59cb97b8e82",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "8c86c98c389d23f84afbcf38d96fe3dcbe8ab29718a825b04140ff7a70a8be68",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "1c2b6b2f9aa0c31a6458336215f6ea5e240d8c10f11c842ffe4fa9f32a4a999c",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "82db008c0fa4189c5f4249a489e47d108e8f1502a5409b76c523d434238f9676",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:jijijitian/altstore-source"
       ],
       "ok": false,
@@ -528,7 +1035,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "a6a1f2a8554e7662a3c2f1766c7b9d646e75d9236df16205b9c75f7610d600f1",
+      "sha256": "d4e25333ba0594990f30292afcb7e7310f4daf226d47dd2ae88a7579ce489dc6",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json"
     },
     {
@@ -547,7 +1054,7 @@
         "trusted_evidence": false,
         "trusted_provenance": []
       },
-      "sha256": "21aa5c01b59c2b43b34fbf95dd0cdc4995876212358e82fe7d296badd659ea89",
+      "sha256": "8a2e1b02bc342435bf05821fd1dde4012b557ee9168f805c89f675c28266375d",
       "url": "https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
     },
     {
@@ -629,6 +1136,253 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "a28900c76f0dc407745d5bb63c5ee4111caf792c76287facb3957211d6a6a05e",
+      "url": "https://raw.githubusercontent.com/open-ani/animeko/bd7a42f3507606eb7ecadf8b1e71a3d8e18fda66/danmaku/ui/src/commonMain/kotlin/DanmakuHost.kt"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "bdec76a041910cc015ad2a3e74f654be70a2f51d4217d962efa86cf928ee1fd4",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "17d1caf1d6084f607c364107559a961e77539a4e52fad689da14ef6c6e6ded50",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0825.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "5dbaf3f068189715f93f6c14c54e848bd8174307ae5bd652d6dc9ede8dc90ac0",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "4d3bdb30e479b03175dc5aa92976323fbe1e39cde0c07f1269bf4b3342916f0a",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0827.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "8943846e729c1d61f1480063304638461e25627403df00368ed33a8210e3ddcf",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "807a297ef5a0a6ec1b502a131a57d2a74aaa8d425133484427152c97eedb6f93",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "5b08a9ac5f063baa157c7e12f3c863bddd917eeddfef763f1d6e662bb24a2bde",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/99188.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "bce6b21e1c9bdc42754ab7f6e934dde26f0b4ef0568b95ffc471e0734081fb4d",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "150359cae592780a11fca92d0cd0f26999e0815cbecc80a9f63d33809e4ae92a",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-22",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "f94d5c3446f093d68fa262861062b85bc919e17cc1dd88dfd89270f1963fe587",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-22",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "5ba89f22c3c4f24b90e967be3caeb62fe06a8ffa65f9d5d64a374c240308d963",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
+        "github:fnosp/anibox"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-10-22",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "369ce66618bb74c5c8fa528436a6afb241158472fd1481223e7ff0369db98276",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:crazybunqnq/animeko-sources"
       ],
       "ok": false,
@@ -667,6 +1421,25 @@
     {
       "error": "invalid-animeko-source",
       "observed_by": [
+        "github:open-ani/animeko"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "sha256": "2e60e1dacabac14b1bfee2893a2efe941eb34b0885dd9e080bc496eea099131c",
+      "url": "https://socialify.git.ci/open-ani/animeko/image?description=1&descriptionEditable=%E9%9B%86%E6%89%BE%E7%95%AA%E3%80%81%E8%BF%BD%E7%95%AA%E3%80%81%E7%9C%8B%E7%95%AA%E7%9A%84%E4%B8%80%E7%AB%99%E5%BC%8F%E5%BC%B9%E5%B9%95%E8%BF%BD%E7%95%AA%E5%B9%B3%E5%8F%B0&font=Jost&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fopen-ani%2Fanimeko%2Frefs%2Fheads%2Fmain%2F.github%2Fassets%2Flogo.png&name=1&owner=1&pattern=Plus&theme=Light"
+    },
+    {
+      "error": "invalid-animeko-source",
+      "observed_by": [
         "github:jijijitian/altstore-source"
       ],
       "ok": false,
@@ -701,8 +1474,82 @@
       },
       "sha256": "08d82d9f91b20af174facd02493c16298a9f25e1c3916c9f8fa1e31dffe06173",
       "url": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps.json"
+    },
+    {
+      "error": "html",
+      "observed_by": [
+        "github:yirenlove/anime-extractor"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://tidelift.com/subscription/pkg/npm-.malept-cross-spawn-promise?utm_medium=referral&utm_source=npm_fund"
+    },
+    {
+      "error": "too-large",
+      "observed_by": [
+        "github:amenoe/anime-chat",
+        "github:yaronluo/doki"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://unpkg.com/bangumi-data@0.3/dist/data.json"
+    },
+    {
+      "error": "html",
+      "observed_by": [
+        "github:fnosp/anibox",
+        "github:zero-wyc/zviewer"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2026-08-24",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://vite.dev/config/"
+    },
+    {
+      "error": "html",
+      "observed_by": [
+        "github:amenoe/anime-chat"
+      ],
+      "ok": false,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-01",
+        "ready": false,
+        "redundant": false,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "url": "https://vitejs.dev/config/"
     }
   ],
-  "updated": "2026-12-31T09:55:15Z",
+  "updated": "2027-01-01T10:22:13Z",
   "version": 1
 }

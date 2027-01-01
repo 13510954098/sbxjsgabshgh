@@ -1,36 +1,16 @@
 {
   "analysis_mode": "static-only",
-  "candidates_checked": 68,
-  "candidates_extracted": 111,
-  "duration_s": 91.61,
+  "candidates_checked": 114,
+  "candidates_extracted": 158,
+  "duration_s": 182.56,
   "input_bytes": {
     "candidate_cache": 0,
-    "candidate_network": 1508479,
-    "platform_static_analysis": 3444087
+    "candidate_network": 12325749,
+    "platform_static_analysis": 22911805
   },
-  "programs_identified": 41,
+  "programs_identified": 45,
   "promoted": [],
   "provider_errors": [
-    {
-      "error": "http-429",
-      "provider": "github-code"
-    },
-    {
-      "error": "http-429",
-      "provider": "github-code"
-    },
-    {
-      "error": "http-429",
-      "provider": "github-code"
-    },
-    {
-      "error": "http-429",
-      "provider": "github-code"
-    },
-    {
-      "error": "http-429",
-      "provider": "github-code"
-    },
     {
       "error": "http-429",
       "provider": "github-code"
@@ -64,20 +44,35 @@
       "provider": "brave-web"
     },
     {
+      "error": "http-422",
+      "provider": "github",
+      "repository": "kajimi16/hit-ani"
+    },
+    {
       "error": "http-409",
       "provider": "github",
       "repository": "qwerzxcva/pilinara-animeko-features"
+    },
+    {
+      "error": "http-422",
+      "provider": "github",
+      "repository": "sunsx9316/DanDanPlay_Experience"
+    },
+    {
+      "error": "http-422",
+      "provider": "github",
+      "repository": "TNXG/selfani"
     }
   ],
   "redundant_candidates": 23,
-  "regex_validations": 24,
-  "rejected_candidates": 38,
-  "repositories_discovered": 24,
-  "run_identity": "github:52943197296:1",
+  "regex_validations": 25,
+  "rejected_candidates": 83,
+  "repositories_discovered": 36,
+  "run_identity": "github:53124657704:1",
   "snapshot_complete": false,
   "third_party_code_executed": false,
   "trusted_programs": 0,
-  "updated": "2026-12-31T09:55:15Z",
-  "valid_candidates": 7,
+  "updated": "2027-01-01T10:22:13Z",
+  "valid_candidates": 8,
   "version": 1
 }
