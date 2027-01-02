@@ -3985,6 +3985,38 @@
       "categories": [
         "subscription"
       ],
+      "commit": "0582322d53ea0f45e710eeba9c99d75e0157f6ea",
+      "default_branch": "main",
+      "evidence_files": [
+        {
+          "path": "sources.json",
+          "score": 6
+        }
+      ],
+      "extracted_url_count": 1,
+      "files_scanned": 1,
+      "generated_source_files": [
+        {
+          "items": 7,
+          "path": "sources.json",
+          "url": "https://raw.githubusercontent.com/Zwkl0916-rgb/animeko-source/main/sources.json"
+        }
+      ],
+      "platform": "github",
+      "repository": "Zwkl0916-rgb/animeko-source",
+      "score": 6,
+      "signals": [
+        "factoryid",
+        "mediasources",
+        "searchconfig",
+        "web-selector"
+      ],
+      "url": "https://github.com/Zwkl0916-rgb/animeko-source"
+    },
+    {
+      "categories": [
+        "subscription"
+      ],
       "commit": "f9ccc984d575017c52f40d57fb00b3bdaa9a669e",
       "default_branch": "main",
       "evidence_files": [
@@ -4032,6 +4064,6 @@
       "url": "https://github.com/zzq-zigong/animeko-source"
     }
   ],
-  "updated": "2027-01-01T10:22:13Z",
+  "updated": "2027-01-02T09:40:05Z",
   "version": 1
 }

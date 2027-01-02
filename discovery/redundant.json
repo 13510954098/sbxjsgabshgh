@@ -45,28 +45,6 @@
       "url": "https://lgd0221.github.io/ani_sources/sources1.json"
     },
     {
-      "items": 21,
-      "new_items": 0,
-      "observed_by": [
-        "github:59hkfcr5bc-sudo/animeko-source"
-      ],
-      "ok": true,
-      "overlap_items": 21,
-      "probation": {
-        "consecutive_successes": 0,
-        "first_seen": "2026-12-25",
-        "ready": false,
-        "redundant": true,
-        "stable_successes": 0,
-        "successful_runs": 0,
-        "trusted_evidence": false,
-        "trusted_provenance": []
-      },
-      "redundant": true,
-      "sha256": "31dbe4bba5c737aff8a9c3613261f270ee96094d980649f0d965bdf12e2a58f3",
-      "url": "https://raw.githubusercontent.com/59hkfcr5bc-sudo/animeko-source/main/sources.json"
-    },
-    {
       "items": 23,
       "new_items": 0,
       "observed_by": [
@@ -505,8 +483,30 @@
       "redundant": true,
       "sha256": "515e6fba3e1cc7ebb2c588c5284ed2364208012d299fe399ecc78aabc39d5c54",
       "url": "https://raw.githubusercontent.com/Zero-wyc/ZViewer/e3d86df1fe804650ee0624e9ae0bbb4330beb31f/backend-go/internal/anisubs/data/default-css1.json"
+    },
+    {
+      "items": 7,
+      "new_items": 0,
+      "observed_by": [
+        "github:zwkl0916-rgb/animeko-source"
+      ],
+      "ok": true,
+      "overlap_items": 7,
+      "probation": {
+        "consecutive_successes": 0,
+        "first_seen": "2027-01-02",
+        "ready": false,
+        "redundant": true,
+        "stable_successes": 0,
+        "successful_runs": 0,
+        "trusted_evidence": false,
+        "trusted_provenance": []
+      },
+      "redundant": true,
+      "sha256": "36e20342c4f69964a2a8e9b27901dc1e69e88fcb29f5be149764340d073c4b4b",
+      "url": "https://raw.githubusercontent.com/Zwkl0916-rgb/animeko-source/main/sources.json"
     }
   ],
-  "updated": "2027-01-01T10:22:13Z",
+  "updated": "2027-01-02T09:40:05Z",
   "version": 1
 }
