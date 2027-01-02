@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 12:49:17 UTC",
- "source_base_commit": "b326b62042566c72c7fde55646abd582f49e9078",
+ "updated": "2027-01-02 06:13:38 UTC",
+ "source_base_commit": "3d25e23fc5b9a6713d7167da9c96e5177f1197fc",
  "output_sha256": "465f88a13c89bb1738d012422f375bdb0fa2a760f86d67efdcdbd4dfbf0aa96c",
  "counts": {
   "all.json": 213,
@@ -228,9 +228,9 @@
   ]
  },
  "source_snapshots": {
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "c57bffd231f12a068c5e861ecf24f2db07f123b7",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "c57bffd231f12a068c5e861ecf24f2db07f123b7",
-  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "c57bffd231f12a068c5e861ecf24f2db07f123b7",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/all.json": "3774281fac4a52f19ba9bb3a0f22b9746946a217",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/online.json": "3774281fac4a52f19ba9bb3a0f22b9746946a217",
+  "https://raw.githubusercontent.com/MajoSissi/animeko-source/main/dist/bt.json": "3774281fac4a52f19ba9bb3a0f22b9746946a217",
   "https://raw.githubusercontent.com/CrazyBunQnQ/animeko-sources/main/animeko.json": "6bae300ed55139580793c4cffa2071aa961a62d8",
   "https://raw.githubusercontent.com/cxay666/ani-yuan/main/ani-yuan.json": "886f1180d7cb33328618143cf073977691d80246",
   "https://raw.githubusercontent.com/DragonheartLX/ani-subs/main/subs/css1.json": "e3e9e81b3c6617434fc647ab1bd22882483bcda3",
@@ -257,7 +257,7 @@
   "https://raw.githubusercontent.com/GoToThePast/AnimekoDataSource/main/dataSource.json": "a6e30c4b0ca980a40b71416ca54d7f674034e3da",
   "https://raw.githubusercontent.com/vioIetMiku/animeko-source/main/source/ani.json": "623281678909029e5bf5c7ae6c1d45f70a6c7c07"
  },
- "source_snapshots_created": 1798807757,
+ "source_snapshots_created": 1798870418,
  "source_snapshot_methods": {
   "https://sub.creamycake.org/v1/css1.json": "not-github",
   "https://sub.creamycake.org/v1/bt1.json": "not-github",
